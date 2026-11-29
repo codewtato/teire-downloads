@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Windows-Download-5FD4A0?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y0RUZFNiI%2BPHBhdGggZD0iTTIgNC42IDEwLjYgMy40VjExLjRIMnpNMTEuNiAzLjMgMjIgMlYxMS40SDExLjZ6TTIgMTIuNkgxMC42VjIwLjZMMiAxOS40ek0xMS42IDEyLjZIMjJWMjJMMTEuNiAyMC43eiIvPjwvc3ZnPg%3D%3D&labelColor=151D1A"></a>
-  <a href="https://github.com/codewtato/teire-descargas/releases/latest/download/Teire.apk"><img alt="Download the Android APK" src="https://img.shields.io/badge/Android-Download_APK-5FD4A0?style=for-the-badge&logo=android&logoColor=F4EFE6&labelColor=151D1A"></a>
+  <a href="https://github.com/codewtato/teire-descargas/releases/download/android/Teire.apk"><img alt="Download the Android APK" src="https://img.shields.io/badge/Android-Download_APK-5FD4A0?style=for-the-badge&logo=android&logoColor=F4EFE6&labelColor=151D1A"></a>
   <a href="https://useteire.app/en/iphone/"><img alt="Install on iPhone" src="https://img.shields.io/badge/iPhone-Install-5FD4A0?style=for-the-badge&logo=apple&logoColor=F4EFE6&labelColor=151D1A"></a>
   <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Download for Linux" src="https://img.shields.io/badge/Linux-Download-5FD4A0?style=for-the-badge&logo=linux&logoColor=F4EFE6&labelColor=151D1A"></a>
 </p>
@@ -218,7 +218,7 @@ All installers are in the [latest release](https://github.com/codewtato/teire-de
 | System | File |
 |---|---|
 | **Windows 10 / 11** | `Teire_…_x64-setup.exe` |
-| **Android** | [`Teire.apk`](https://github.com/codewtato/teire-descargas/releases/latest/download/Teire.apk) |
+| **Android** | [`Teire.apk`](https://github.com/codewtato/teire-descargas/releases/download/android/Teire.apk) |
 | **iPhone** | No file: install it from Safari ([guide](https://useteire.app/en/iphone/)) |
 | **Any Linux** | `Teire_….AppImage` |
 | **Fedora / openSUSE** | `Teire-….rpm` |
