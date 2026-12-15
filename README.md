@@ -163,9 +163,9 @@ A **canvas shared by everyone**, with no owner, r/place style: every day you get
 
 ## Your Space, with your AI agent
 
-Connect **Claude Code, Codex, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, images and **arrows with their labels** ("inspired", "depends on"). And it tidies up too: it creates notes, lists and sections, writes Markdown documents, adds images and links, and connects them with arrows. If you let it, it reads your Teire notes to understand what you're working on, and whatever it writes goes into an **"Agentes"** category, so it never gets lost among yours.
+Connect **Claude Code, Codex, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, PDF and Word files, **what your photos show** and **arrows with their labels** ("inspired", "depends on"). And it tidies up too: it creates new Spaces, notes, lists and sections, writes Markdown documents, adds images and titled links, and connects them with arrows. If you let it, it reads your Teire notes to understand what you're working on, and whatever it writes goes into an **"Agentes"** category, so it never gets lost among yours.
 
-You watch it work **live, like any other person**: its face at the top ("Claude · yours"), its cursor moving to whatever it touches and, on the right, every step it takes. Each step has **Undo**, and **Pause** stops it whenever you want. Everyone else in the Space sees it too.
+You watch it work **live, like any other person**: its face and name at the top ("Claude Code · yours"), its cursor moving to whatever it adds, changes or reads and, on the right, every step it takes. When it disconnects, it's gone. Each step has **Undo**, and **Pause** stops it whenever you want. Everyone else in the Space sees it too.
 
 - **You're in charge:** it's off by default. In **Profile → AI agents** you choose which Spaces it can open (view only, or view and edit) and what it can do with your notes. It never sees PIN-protected notes.
 - **It stays on your computer:** the agent talks to the Teire you have open, with a key that changes every time you open it.
