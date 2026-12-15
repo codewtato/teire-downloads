@@ -98,7 +98,7 @@ Share a list or a note by their `@username` and watch them fill it in, letter by
 
 ### Space
 
-A place for your group: a canvas with **notes, files, kanban boards, tables, a calendar and whiteboards**, plus chat and live cursors. If two people type at once, the changes merge; and the **history** brings back anything that was removed. Invite anyone with a **24-hour link**, even if they don't have Teire.
+A place for your group: a canvas with **notes, files, `.md` documents, kanban boards, tables, a calendar and whiteboards**, connected with **labeled arrows**, plus chat and live cursors. Search inside with `Ctrl+F`. If two people type at once, the changes merge; and the **history** brings back anything that was removed. Invite anyone with a **24-hour link**, even if they don't have Teire.
 
 </td>
 </tr>
@@ -160,6 +160,22 @@ A **canvas shared by everyone**, with no owner, r/place style: every day you get
 </td>
 </tr>
 </table>
+
+## Your Space, with your AI agent
+
+Connect **Claude Code, Codex, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, images and **arrows with their labels** ("inspired", "depends on"). And it tidies up too: it creates notes, lists and sections, writes Markdown documents, adds images and links, and connects them with arrows. If you let it, it reads your Teire notes to understand what you're working on, and whatever it writes goes into an **"Agentes"** category, so it never gets lost among yours.
+
+You watch it work **live, like any other person**: its face at the top ("Claude · yours"), its cursor moving to whatever it touches and, on the right, every step it takes. Each step has **Undo**, and **Pause** stops it whenever you want. Everyone else in the Space sees it too.
+
+- **You're in charge:** it's off by default. In **Profile → AI agents** you choose which Spaces it can open (view only, or view and edit) and what it can do with your notes. It never sees PIN-protected notes.
+- **It stays on your computer:** the agent talks to the Teire you have open, with a key that changes every time you open it.
+- **Connecting it is one command:** Profile → AI agents gives it to you ready to copy. For example, in Claude Code:
+
+```
+claude mcp add --scope user teire -- "<path to Teire>" mcp
+```
+
+Desktop only (Windows and Linux), with an account. Watching the agent live is part of the **New Teire design**.
 
 ## Meet Pip
 
