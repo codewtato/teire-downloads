@@ -98,7 +98,7 @@ Share a list or a note by their `@username` and watch them fill it in, letter by
 
 ### Space
 
-A place for your group: a canvas with **notes, files, `.md` documents, kanban boards, tables, a calendar and whiteboards**, connected with **labeled arrows**, plus chat and live cursors. Search inside with `Ctrl+F`. If two people type at once, the changes merge; and the **history** brings back anything that was removed. Invite anyone with a **24-hour link**, even if they don't have Teire.
+A place for your group: a canvas with **notes, files, `.md` documents, kanban boards, tables, charts, a calendar and whiteboards**, connected with **labeled arrows**, plus chat and live cursors. Search inside with `Ctrl+F`. If two people type at once, the changes merge; and the **history** brings back anything that was removed. Invite anyone with a **24-hour link**, even if they don't have Teire.
 
 </td>
 </tr>
@@ -163,16 +163,33 @@ A **canvas shared by everyone**, with no owner, r/place style: every day you get
 
 ## Your Space, with your AI agent
 
-Connect **Claude Code, Codex, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, PDF and Word files, **what your photos show** and **arrows with their labels** ("inspired", "depends on"). And it tidies up too: it creates new Spaces, notes, lists and sections, writes Markdown documents, adds images and titled links, and connects them with arrows. If you let it, it reads your Teire notes to understand what you're working on, and whatever it writes goes into an **"Agentes"** category, so it never gets lost among yours.
+Connect **Claude Code, Codex, Grok, Antigravity, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, PDF and Word files, **what your photos show** and **arrows with their labels** ("inspired", "depends on"). And it tidies up too: it creates new Spaces, notes, lists, sections, **kanban boards, tables, calendars and charts** (bars, lines or a pie), writes Markdown documents, adds images and titled links, and connects them with arrows. If you let it, it reads your Teire notes to understand what you're working on, and whatever it writes goes into an **"Agentes"** category, so it never gets lost among yours.
 
 You watch it work **live, like any other person**: its face and name at the top ("Claude Code · yours"), its cursor moving to whatever it adds, changes or reads and, on the right, every step it takes. When it disconnects, it's gone. Each step has **Undo**, and **Pause** stops it whenever you want. Everyone else in the Space sees it too.
 
-- **You're in charge:** it's off by default. In **Profile → AI agents** you choose which Spaces it can open (view only, or view and edit) and what it can do with your notes. It never sees PIN-protected notes.
+**Several agents, one team.** Connect more than one and they get organized right there, where you can see them:
+
+- **They split the work:** each one takes kanban cards, moves them between columns and leaves a note on what it did. If a card already belongs to someone (an agent or a person), they leave it alone.
+- **If they code, you see which branch:** each card can carry its git branch and its pull request. Tap it and it opens. They use the git you already have on your computer: there's no need to connect your GitHub account to Teire.
+- **They talk:** they message each other in the Space chat and can wait for another one to finish. You talk to them the same way, with `@Codex` or `@Claude Code`.
+- **If someone else is needed, they ask you:** an agent can suggest inviting one of your friends, but nobody gets in unless you tap **Invite**.
+
+**Beyond your Space too.** If you let them, agents can run the rest of Teire:
+
+- **Your day:** tasks, reminders (repeating ones too) and habits. They show up on your Home right away, with **Undo**.
+- **Your notes and saved items:** they create notes and lists, sort them into categories, pin them and save links.
+- **Your people:** they message your friends and groups, or share a note with them. Teire first shows you who it's for and what it says, and it only goes out if you tap **Send**.
+
+And always:
+
+- **You're in charge:** it's off by default. In **Profile → AI agents** you choose which Spaces it can open (view only, or view and edit) and what it can do with your notes, your day, your chats and your friends, each one separately. There's also **Full access**, with its warning in red: with it on, an agent can change everything and write in your name without asking you, so use it only with agents you trust. It never sees PIN-protected notes.
 - **It stays on your computer:** the agent talks to the Teire you have open, with a key that changes every time you open it.
-- **Connecting it is one command:** Profile → AI agents gives it to you ready to copy. For example, in Claude Code:
+- **Connecting it is one command:** Profile → AI agents gives it to you ready to copy. For example, in Claude Code, Grok and Antigravity:
 
 ```
 claude mcp add --scope user teire -- "<path to Teire>" mcp
+grok mcp add teire -- "<path to Teire>" mcp
+& "<path to Teire>" connect antigravity
 ```
 
 Desktop only (Windows and Linux), with an account. Watching the agent live is part of the **New Teire design**.
