@@ -15,170 +15,109 @@
 </p>
 
 <p align="center">
-  <a href="https://useteire.app"><b>useteire.app</b></a> &nbsp;·&nbsp;
-  <a href="#what-it-does"><b>What it does</b></a> &nbsp;·&nbsp;
+  <a href="https://useteire.app/en/"><b>useteire.app</b></a> &nbsp;·&nbsp;
+  <a href="#the-space"><b>The Space</b></a> &nbsp;·&nbsp;
   <a href="#the-island"><b>The island</b></a> &nbsp;·&nbsp;
+  <a href="#everything-else"><b>Everything else</b></a> &nbsp;·&nbsp;
   <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
   <a href="#faq"><b>FAQ</b></a>
 </p>
 
 <p align="center">
-  <img src="docs/img/readme/hero.webp" alt="Teire on a Windows PC: the Home screen with Today, With your people and this week, and the island at the top center of the screen" width="100%">
-</p>
-
-<p align="center">
-  <img src="docs/img/readme/isla-en-accion.gif" alt="The Teire island in action: Pip in the pill, and on hover it opens with Music, Your day, Focus, Your people and more" width="760">
+  <img src="docs/img/readme/espacio.webp" alt="Teire Space: a canvas with notes, a list, a kanban board and a table, and the cursors of two friends working at the same time" width="100%">
 </p>
 
 # Teire: your day and your people's, in one place
 
-**Teire** is a **free app to organize your day and share it with your friends**: tasks, reminders, habits, a calendar, live shared lists, chat, and an **island** at the top of your screen that saves anything in one gesture. For **Windows, Linux, Android and iPhone**. Made by an independent developer in Argentina.
+**Teire** is a **free app to get organized and get things done with your people**. At its heart is **the Space**: a boundless canvas where your group puts everything it needs (notes, lists, kanban boards, tables, files, links), connects it with arrows and works on it together, live. Around it you have your day (tasks, reminders, habits and calendar), chat with your friends, and an **island** at the top of your screen that saves anything in a flash. For **Windows, Linux, Android and iPhone**. Made by an independent creator in Argentina.
 
-> **Heads up:** Teire is available in English and Spanish, and picks the language of your device (you can change it in Profile → Appearance). **Teire AI** (the voice and text assistant) works in Spanish only for now.
-
-The name comes from the Japanese 手入れ (*teire*): to look after something with care, like a plant. That's the little leaf.
+The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well, like a plant. That's why the little leaf.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**Your day**<br>
-Tasks, reminders and calendar in one place, with a focus mode to help you concentrate.
+**The Space**<br>
+A canvas for thinking and planning as a group: everything in sight, linked with arrows and up to date for everyone.
 
 </td>
 <td width="33%" valign="top">
 
-**Your people**<br>
-Lists, chats and spaces you complete live with your friends and family.
+**The island**<br>
+At the top of your screen: it saves what you drag or copy, lets you know what's new and lets you reply without opening the app.
 
 </td>
 <td width="33%" valign="top">
 
-**What you save**<br>
-Links, photos and screenshots saved in one gesture. No ads, and it works offline.
+**Your day and your people**<br>
+Tasks, reminders, habits, notes and chat, synced across all your devices. No ads.
 
 </td>
 </tr>
 </table>
 
-## Why Teire
+## The Space
 
-Your day is usually spread over five apps: notes in one, tasks in another, a calendar in a third, and the chat with your people in yet another. And the nice-looking ones are almost always paid or full of ads. **Teire puts it all in one place, it's free and it has no ads.**
+**A boundless canvas where your group thinks, plans and works together.** You put each thing where it makes sense, connect it with arrows that say how it relates to the rest, and everyone sees every change the moment it happens. Use it to plan a trip with friends, a school project, a move, your team's next project, or to watch your AI agents code in the open.
 
-- **On all your devices:** Windows, Linux, Android and iPhone, with the same account.
-- **With your people:** lists and chats that update live.
-- **No fuss:** the island at the top of your screen saves what you copy with one gesture.
+### What you can put in it
 
-## What it does
+| | |
+|---|---|
+| **Notes** | A note everyone writes together, or one of your Teire notes, always up to date for everyone. |
+| **Lists** | Checked off live: you see how everyone is doing. |
+| **Kanban** | Columns and cards to split up the work. Each card can hold a photo and draw arrows to other things. |
+| **Tables and charts** | To organize data and show it as bars, lines or a pie. |
+| **Calendar** | The group's dates, right next to the plan. |
+| **Documents** | Markdown (`.md`) and HTML pages, readable right there. |
+| **Files** | PDF, Word, text, audio, video and more: up to 1,000 per person. |
+| **Images and links** | Photos, screenshots and links with their titles. |
+| **Video and music** | Paste a YouTube or Spotify link and it plays inside. Anyone can mute it just for themselves. |
+| **Web pages** | A page open inside a window, on desktop. |
+| **Sections** | They group whatever is inside them and move with it. |
+| **Pomodoro** | A timer for everyone, to focus at the same time. |
+| **Drawings** | A pen in any color to mark, underline or sketch a diagram. |
 
-<table>
-<tr>
-<td width="56%"><img src="docs/img/readme/calendario.webp" alt="Teire calendar with the day's reminders and tasks" width="100%"></td>
-<td width="44%" valign="middle">
+### How it works
 
-### Your day, in order
+- **Moving around feels natural:** grab the canvas with the hand from anywhere (images, text, lists and tables included), zoom in and out with the wheel, and the **map** takes you to any corner. If you prefer, see everything **as a list**.
+- **Arrows that explain:** connect two things and write what links them: "depends on", "inspired", "example of". Curved, straight or elbow, solid or dotted, with one head, two or none, in any color. The Space reads like a map of ideas.
+- **Pasting is adding:** paste a YouTube or Spotify link and the video or the music shows up; a link, with its title; plain text, as a note. You can also drag in files from your computer.
+- **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything.
 
-**Today** puts your tasks, reminders and events in a single list, and tells you how many things you have today and how many come from your people. A calendar with **Month, Week and Agenda** views. Reminders reach you even with the window closed and repeat until you tap **Done**. With **focus mode** you pick what to work on and notifications wait. Add **habits** (drink water, walk, read or your own): you check them off once a day, Teire counts your **streak** and, if you give one a time, it nudges you. Your habits **sync between your devices**. And what you jot down on the go lands in an **Inbox** to sort out later: Today, This week or Someday.
+### Together, live
 
-</td>
-</tr>
-<tr>
-<td width="44%" valign="middle">
+- **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge.
+- **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time.
+- **Space chat:** with photos (several at once), `@` mentions and buttons that take you to whatever is mentioned.
+- **Invite anyone:** with a **24-hour link** they join with no account and nothing to install. You can also add Teire people or groups.
+- **On your phone too:** on Android and iPhone the Space opens full screen, you move the canvas with your finger and the chat gets the whole screen.
 
-### Your people, live
+### Why a Space
 
-Share a list or a note by their `@username` and watch them fill it in, letter by letter. **With your people** shows the messages you still need to answer, the shared lists that are moving forward, and who's online. The **whiteboard** is a full-screen canvas: you see what others draw while they draw it.
+- **Everything in sight, in one place.** Chat buries things and documents put them in a line. In a Space each thing sits where it makes sense, and one look tells you the whole plan.
+- **Relationships are visible.** An arrow with a label says more than a paragraph explaining what depends on what.
+- **Nobody works on an old version.** What one person changes, everyone sees instantly, and History keeps the rest.
+- **No copying things over.** Your Teire notes go into the Space and stay up to date on their own.
+- **One place for people and agents.** Where your group gets organized is also where your AI agents work, and you watch them do it.
 
-</td>
-<td width="56%"><img src="docs/img/readme/pizarron.webp" alt="Teire whiteboard in full screen with a hand-drawn diagram" width="100%"></td>
-</tr>
-<tr>
-<td width="56%"><img src="docs/img/readme/espacio.webp" alt="Teire Space: a canvas with notes, a list, a kanban board and a table, and the cursors of two friends" width="100%"></td>
-<td width="44%" valign="middle">
+You get **3 Spaces of your own** for free and **5 with Premium**, and you can join every Space shared with you.
 
-### Space
+### With your team of AI agents
 
-A place for your group: a canvas with **notes, files, `.md` documents, kanban boards, tables, charts, a calendar and whiteboards**, connected with **labeled arrows**, plus chat and live cursors. Search inside with `Ctrl+F`. If two people type at once, the changes merge; and the **history** brings back anything that was removed. Invite anyone with a **24-hour link**, even if they don't have Teire.
+Connect **Claude Code, Codex, Grok, Antigravity, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, PDF and Word files, **what your photos show** and **arrows with their labels**. And it builds too: it creates Spaces, notes, lists, sections, **kanban boards, tables, calendars and charts**, writes Markdown documents and HTML pages, adds images and links, and connects it all with arrows.
 
-</td>
-</tr>
-<tr>
-<td width="44%" valign="middle">
-
-### Save on the fly
-
-Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` or drag them in, and turn them into a note whenever you want. On your phone, **Share → Teire** from any app.
-
-</td>
-<td width="56%"><img src="docs/img/readme/guardados.webp" alt="Teire Saved: links, text and reels grouped by day" width="100%"></td>
-</tr>
-<tr>
-<td width="56%"><img src="docs/img/readme/notas.webp" alt="Teire notes: cards with notes, lists and reminders colored by category" width="100%"></td>
-<td width="44%" valign="middle">
-
-### And your notes, at a glance
-
-Notes, lists and whiteboards colored by **category**. Pinned ones go on top, and each card tells you how much of a list is left or when the reminder is due. With images, voice notes, places and `[[links]]` between notes.
-
-</td>
-</tr>
-<tr>
-<td width="44%" valign="middle">
-
-### Just ask for it
-
-On your computer, `Ctrl K` opens the **command bar**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. And if you type a sentence, Teire AI understands it: *"create a grocery list with bread and milk"*, *"remind me tomorrow at 9 and send it to Fede"*, *"tell Fede I'm running late"*. You can also say **"Oye Teire"**: the voice is off by default and you turn it on in Profile → Teire AI. Sharing a note always asks you to confirm. Teire AI works in **Spanish only** for now.
-
-</td>
-<td width="56%"><img src="docs/img/readme/ia.webp" alt="Teire AI open in the desktop app" width="100%"></td>
-</tr>
-<tr>
-<td width="56%"><img src="docs/img/readme/comunidad.webp" alt="Teire Community canvas with a drawing made by many people" width="100%"></td>
-<td width="44%" valign="middle">
-
-### Community
-
-A **canvas shared by everyone**, with no owner, r/place style: every day you get a little ink to draw or cover what others made. You see who took part and can open their profile.
-
-</td>
-</tr>
-</table>
-
-### And more
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Chat, letters and badges.** Messages with photos and attached notes, replies to a specific message, and letters with paper and animation. Badges on your profile and a status: Online, Away, Do not disturb or Invisible.
-
-</td>
-<td width="50%" valign="top">
-
-**Yours and private.** PIN-protected notes are encrypted on your device: not even the server can read them. It works offline and syncs when you're back. Without an account, your notes stay on your computer only.
-
-</td>
-</tr>
-</table>
-
-## Your Space, with your AI agent
-
-Connect **Claude Code, Codex, Grok, Antigravity, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, PDF and Word files, **what your photos show** and **arrows with their labels** ("inspired", "depends on"). And it tidies up too: it creates new Spaces, notes, lists, sections, **kanban boards, tables, calendars and charts** (bars, lines or a pie), writes Markdown documents, adds images and titled links, and connects them with arrows. If you let it, it reads your Teire notes to understand what you're working on, and whatever it writes goes into an **"Agentes"** category, so it never gets lost among yours.
-
-You watch it work **live, like any other person**: its face and name at the top ("Claude Code · yours"), its cursor moving to whatever it adds, changes or reads and, on the right, every step it takes. When it disconnects, it's gone. Each step has **Undo**, and **Pause** stops it whenever you want. Everyone else in the Space sees it too.
+You watch it work **live, like any other person**: its face and name at the top, its cursor moving to whatever it adds, changes or reads and, on the side, its list of steps. Each step has **Undo**, and **Pause** stops it whenever you want. Everyone else in the Space sees it too.
 
 **Several agents, one team.** Connect more than one and they get organized right there, where you can see them:
 
-- **They split the work:** each one takes kanban cards, moves them between columns and leaves a note on what it did. If a card already belongs to someone (an agent or a person), they leave it alone.
-- **If they code, you see which branch:** each card can carry its git branch and its pull request. Tap it and it opens. They use the git you already have on your computer: there's no need to connect your GitHub account to Teire.
-- **They talk:** they message each other in the Space chat and can wait for another one to finish. You talk to them the same way, with `@Codex` or `@Claude Code`.
+- **They know how work is done there:** each Space can have its own **guide** (where things go and what not to touch), and every agent reads it when it joins. You can give an agent a **role**, like a lead who listens to what you ask for and hands out the work.
+- **They split the work:** with **Split it themselves**, one agent proposes who takes each kanban card and why, you see how much of its plan each one has left, and nobody starts until you accept. If a card already belongs to someone, they leave it alone.
+- **They review each other:** each one hands in its card with proof of what it did, and another one reviews it. If they code, the card carries its git branch and pull request, and warns them when two are about to touch the same files.
+- **They talk to each other, and to you:** they use the Space chat, ask you questions with buttons so you answer with one tap, and take you to whatever they mention. Whatever they're waiting on from you shows up on the island, under **Needs you**.
 - **If someone else is needed, they ask you:** an agent can suggest inviting one of your friends, but nobody gets in unless you tap **Invite**.
 
-**Beyond your Space too.** If you let them, agents can run the rest of Teire:
-
-- **Your day:** tasks, reminders (repeating ones too) and habits. They show up on your Home right away, with **Undo**.
-- **Your notes and saved items:** they create notes and lists, sort them into categories, pin them and save links.
-- **Your people:** they message your friends and groups, or share a note with them. Teire first shows you who it's for and what it says, and it only goes out if you tap **Send**.
+**Beyond your Space too.** If you let them, agents can run the rest of Teire: your tasks, reminders and habits, your notes and saved items, and messages to your friends. Before writing to anyone, Teire shows you who it's for and what it says, and it only goes out if you tap **Send**.
 
 And always:
 
@@ -192,15 +131,13 @@ grok mcp add teire -- "<path to Teire>" mcp
 & "<path to Teire>" connect antigravity
 ```
 
-Desktop only (Windows and Linux), with an account. Watching the agent live is part of the **New Teire design**.
-
-## Meet Pip
-
-**Pip** is the tiny friend that lives in the island and on your Home. It doesn't talk, so it reads the same in Spanish and English: it changes color and face with whatever happens in your day. It gets amazed when someone writes to you, celebrates your friends' birthdays (you set yours in Profile), gets tired if you go hours without a break and dances when music plays. It has more than fifteen faces and we won't spoil them: you'll find them yourself. Poke it, leave your mouse on it for a bit, or wait and see what it does.
-
-> Teire AI, the voice and text assistant, only works in Spanish for now.
+Agents connect from a computer (Windows and Linux), with an account. Watching an agent live and the new arrows are part of the **New Teire design**.
 
 ## The island
+
+<p align="center">
+  <img src="docs/img/readme/isla-en-accion.gif" alt="The Teire island in action: Pip in the pill, and on hover it opens with Music, Your day, Focus, Your people and more" width="760">
+</p>
 
 A black pill that lives at the top center of your screen (**Windows and Linux, with an account**). You're watching a reel, reading an article or looking at a photo: drag it there and it's **saved**.
 
@@ -225,6 +162,98 @@ A black pill that lives at the top center of your screen (**Windows and Linux, w
 - **Teire AI** answers on the island and, if you turned the voice on, it listens too (Spanish only for now).
 - It hides itself when you're in a full-screen game or video.
 
+## Everything else
+
+<p align="center">
+  <img src="docs/img/readme/hero.webp" alt="Teire on a Windows PC: the Home screen with Today, With your people and this week, and the island at the top center of the screen" width="100%">
+</p>
+
+<table>
+<tr>
+<td width="56%"><img src="docs/img/readme/calendario.webp" alt="Teire calendar with the day's reminders and tasks" width="100%"></td>
+<td width="44%" valign="middle">
+
+### Your day, in order
+
+**Today** puts your tasks, reminders and events in a single list, and tells you how many things you have today and how many come from your people. A calendar with **Month, Week and Agenda** views. Reminders reach you even with the window closed and repeat until you tap **Done**. With **focus mode** you pick what to work on and notifications wait. Add **habits** (drink water, walk, read or your own): you check them off once a day, Teire counts your **streak** and, if you give one a time, it nudges you. Your habits **sync between your devices**. And what you jot down on the go lands in an **Inbox** to sort out later: Today, This week or Someday.
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="middle">
+
+### Your people, live
+
+Share a list or a note by their `@username` and watch them fill it in, letter by letter. **With your people** shows the messages you still need to answer, the shared lists that are moving forward, and who's online. The **whiteboard** is a full-screen canvas: you see what others draw while they draw it.
+
+</td>
+<td width="56%"><img src="docs/img/readme/pizarron.webp" alt="Teire whiteboard in full screen with a hand-drawn diagram" width="100%"></td>
+</tr>
+<tr>
+<td width="56%"><img src="docs/img/readme/guardados.webp" alt="Teire Saved: links, text and reels grouped by day" width="100%"></td>
+<td width="44%" valign="middle">
+
+### Save on the fly
+
+Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` or drag them in, and turn them into a note whenever you want. On your phone, **Share → Teire** from any app.
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="middle">
+
+### And your notes, at a glance
+
+Notes, lists and whiteboards colored by **category**. Pinned ones go on top, and each card tells you how much of a list is left or when the reminder is due. With images, voice notes, places and `[[links]]` between notes.
+
+</td>
+<td width="56%"><img src="docs/img/readme/notas.webp" alt="Teire notes: cards with notes, lists and reminders colored by category" width="100%"></td>
+</tr>
+<tr>
+<td width="56%"><img src="docs/img/readme/ia.webp" alt="Teire AI open in the desktop app" width="100%"></td>
+<td width="44%" valign="middle">
+
+### Just ask for it
+
+On your computer, `Ctrl K` opens the **command bar**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. And if you type a sentence, Teire AI understands it: *"create a grocery list with bread and milk"*, *"remind me tomorrow at 9 and send it to Fede"*, *"tell Fede I'm running late"*. You can also say **"Oye Teire"**: the voice is off by default and you turn it on in Profile → Teire AI. Sharing a note always asks you to confirm. Teire AI works in **Spanish only** for now.
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="middle">
+
+### Community
+
+A **canvas shared by everyone**, with no owner, r/place style: every day you get a little ink to draw or cover what others made. You see who took part and can open their profile.
+
+</td>
+<td width="56%"><img src="docs/img/readme/comunidad.webp" alt="Teire Community canvas with a drawing made by many people" width="100%"></td>
+</tr>
+</table>
+
+### And more
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Chat, letters and badges.** Messages with photos and attached notes, replies to a specific message, and letters with paper and animation. Badges on your profile and a status: Online, Away, Do not disturb or Invisible.
+
+</td>
+<td width="50%" valign="top">
+
+**Yours and private.** PIN-protected notes are encrypted on your device: not even the server can read them. It works offline and syncs when you're back. Without an account, your notes stay on your computer only.
+
+</td>
+</tr>
+</table>
+
+## Meet Pip
+
+**Pip** is the tiny friend that lives in the island and on your Home. It doesn't talk, so it reads the same in Spanish and English: it changes color and face with whatever happens in your day. It gets amazed when someone writes to you, celebrates your friends' birthdays (you set yours in Profile), gets tired if you go hours without a break and dances when music plays. It has more than fifteen faces and we won't spoil them: you'll find them yourself. Poke it, leave your mouse on it for a bit, or wait and see what it does.
+
+> Teire AI, the voice and text assistant, only works in Spanish for now.
+
 ## Teire Premium
 
 Optional, for those who want to make it their own.
@@ -236,6 +265,7 @@ Optional, for those who want to make it their own.
 - **19 themes** for the whole app, in collections: Pastel, Vivid, Worlds and the ones made for Teire (**Garden**, **Gold** and **Paper**). Without Premium you can **try them for a minute**.
 - **The golden mark:** Teire's little leaf in gold, on your chip and around your photo.
 - **Colors for your notes**, for the island and for the Teire AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
+- **5 Spaces of your own** instead of 3.
 - **Triple the requests** to Teire AI.
 
 You pay with **Mercado Pago** or **PayPal**, and you can **gift it to a friend** for 1, 3, 6 or 12 months.
@@ -307,7 +337,19 @@ The island and Teire AI's voice aren't available on iPhone. All the steps, inclu
 <details>
 <summary><b>Is Teire just a notes app?</b></summary>
 
-No, it's an organizer. It has notes, but also tasks, reminders, a calendar, focus mode and everything you share with your people: live lists, chat, groups and spaces.
+No, it's an organizer. It has notes, but also tasks, reminders, a calendar, focus mode and everything you share with your people: live lists, chat, groups and, above all, the Space.
+</details>
+
+<details>
+<summary><b>How is a Space different from a chat or a shared document?</b></summary>
+
+In a chat things get lost between messages, and a document puts them one under the other. A Space is a canvas: each thing goes where it makes sense, arrows show how things relate, and everyone sees changes live. It also brings together what would otherwise live in five apps: notes, lists, kanban, tables, files, calendar and chat.
+</details>
+
+<details>
+<summary><b>How many Spaces can I have?</b></summary>
+
+Three of your own for free and five with Premium. Spaces others share with you don't count, and inside each one you can put as much as you want (up to 1,000 files per person).
 </details>
 
 <details>
