@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/img/readme/espacio.webp" alt="Teire Space: a canvas with notes, a list, a kanban board and a table, and the cursors of two friends working at the same time" width="100%">
+  <img src="docs/img/readme/espacio.webp" alt="Teire Space: a canvas with notes, a list and a board, with two AI agents working at the same time and a panel showing what each one is doing" width="100%">
 </p>
 
 # Teire: your day and your people's, in one place
@@ -89,7 +89,8 @@ Tasks, reminders, habits, notes and chat, synced across all your devices. No ads
 
 - **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge.
 - **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time.
-- **Space chat:** with photos (several at once), `@` mentions and buttons that take you to whatever is mentioned.
+- **Space chat:** with photos (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own) and buttons that take you to whatever is mentioned.
+- **Every Space in its place:** sort them into folders with an emoji and a color, and if one gets distracting, **mute** it for 1 hour, 8 hours or until you turn it back on: it stops notifying you on your computer and your phone.
 - **Invite anyone:** with a **24-hour link** they join with no account and nothing to install. You can also add Teire people or groups.
 - **On your phone too:** on Android and iPhone the Space opens full screen, you move the canvas with your finger and the chat gets the whole screen.
 
@@ -115,9 +116,12 @@ You watch it work **live, like any other person**: its face and name at the top,
 - **They split the work:** with **Split it themselves**, one agent proposes who takes each kanban card and why, you see how much of its plan each one has left, and nobody starts until you accept. If a card already belongs to someone, they leave it alone.
 - **They review each other:** each one hands in its card with proof of what it did, and another one reviews it. If they code, the card carries its git branch and pull request, and warns them when two are about to touch the same files.
 - **They talk to each other, and to you:** they use the Space chat, ask you questions with buttons so you answer with one tap, and take you to whatever they mention. Whatever they're waiting on from you shows up on the island, under **Needs you**.
+- **You're in charge:** from an agent's face you can pause it, resume it or remove it (its cards go to another one), and watch **live** what it's testing, with a screenshot of every step. If it goes wrong, stop it with a note; when it's done, step through the replay.
 - **If someone else is needed, they ask you:** an agent can suggest inviting one of your friends, but nobody gets in unless you tap **Invite**.
 
 **Beyond your Space too.** If you let them, agents can run the rest of Teire: your tasks, reminders and habits, your notes and saved items, and messages to your friends. Before writing to anyone, Teire shows you who it's for and what it says, and it only goes out if you tap **Send**.
+
+**And on your computer (Beta, Windows).** If you turn it on in **Profile → AI agents → Control your computer**, one agent at a time, an agent can look at your screen and use the mouse and keyboard, even across several monitors. While it works, a green border surrounds the screen; before sending, deleting, installing, paying for or closing anything, Teire asks you, and you can stop it instantly by pressing `Esc` twice or moving the mouse.
 
 And always:
 
@@ -190,7 +194,7 @@ Share a list or a note by their `@username` and watch them fill it in, letter by
 <td width="56%"><img src="docs/img/readme/pizarron.webp" alt="Teire whiteboard in full screen with a hand-drawn diagram" width="100%"></td>
 </tr>
 <tr>
-<td width="56%"><img src="docs/img/readme/guardados.webp" alt="Teire Saved: links, text and reels grouped by day" width="100%"></td>
+<td width="56%"><img src="docs/img/readme/guardados.webp" alt="Teire Saved: links and text grouped by day" width="100%"></td>
 <td width="44%" valign="middle">
 
 ### Save on the fly
@@ -227,7 +231,7 @@ On your computer, `Ctrl K` opens the **command bar**: search screens, notes, rem
 A **canvas shared by everyone**, with no owner, r/place style: every day you get a little ink to draw or cover what others made. You see who took part and can open their profile.
 
 </td>
-<td width="56%"><img src="docs/img/readme/comunidad.webp" alt="Teire Community canvas with a drawing made by many people" width="100%"></td>
+<td width="56%"><img src="docs/img/readme/comunidad.webp" alt="Teire Community canvas with a drawing made by two people, today's ink and who took part" width="100%"></td>
 </tr>
 </table>
 
