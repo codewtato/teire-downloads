@@ -89,7 +89,7 @@ Tasks, reminders, habits, notes and chat, synced across all your devices. No ads
 
 - **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge.
 - **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time.
-- **Space chat:** with photos (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own) and buttons that take you to whatever is mentioned.
+- **Space chat:** with photos (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own), 6 tones to choose from and buttons that take you to whatever is mentioned.
 - **Every Space in its place:** sort them into folders with an emoji and a color, and if one gets distracting, **mute** it for 1 hour, 8 hours or until you turn it back on: it stops notifying you on your computer and your phone.
 - **Invite anyone:** with a **24-hour link** they join with no account and nothing to install. You can also add Teire people or groups.
 - **On your phone too:** on Android and iPhone the Space opens full screen, you move the canvas with your finger and the chat gets the whole screen.
@@ -112,7 +112,7 @@ You watch it work **live, like any other person**: its face and name at the top,
 
 **Several agents, one team.** Connect more than one and they get organized right there, where you can see them:
 
-- **They know how work is done there:** each Space can have its own **guide** (where things go and what not to touch), and every agent reads it when it joins. You can give an agent a **role**, like a lead who listens to what you ask for and hands out the work.
+- **They know how work is done there:** each Space can have its own **guide** (where things go and what not to touch), and every agent reads it when it joins. You can give an agent a **role**, like a lead who listens to what you ask for and hands out the work. Every agent arrives with a **person's name** and a face of its own, and when the lead runs low on plan, it **hands the role** to whoever has the most left.
 - **They split the work:** with **Split it themselves**, one agent proposes who takes each kanban card and why, you see how much of its plan each one has left, and nobody starts until you accept. If a card already belongs to someone, they leave it alone.
 - **They review each other:** each one hands in its card with proof of what it did, and another one reviews it. If they code, the card carries its git branch and pull request, and warns them when two are about to touch the same files.
 - **They talk to each other, and to you:** they use the Space chat, ask you questions with buttons so you answer with one tap, and take you to whatever they mention. Whatever they're waiting on from you shows up on the island, under **Needs you**.
@@ -121,7 +121,7 @@ You watch it work **live, like any other person**: its face and name at the top,
 
 **Beyond your Space too.** If you let them, agents can run the rest of Teire: your tasks, reminders and habits, your notes and saved items, and messages to your friends. Before writing to anyone, Teire shows you who it's for and what it says, and it only goes out if you tap **Send**.
 
-**And on your computer (Beta, Windows).** If you turn it on in **Profile → AI agents → Control your computer**, one agent at a time, an agent can look at your screen and use the mouse and keyboard, even across several monitors. While it works, a green border surrounds the screen; before sending, deleting, installing, paying for or closing anything, Teire asks you, and you can stop it instantly by pressing `Esc` twice or moving the mouse.
+**And on your computer (Beta, Windows).** If you turn it on in **Profile → AI agents → Control your computer**, one agent at a time, an agent can look at your screen and use the mouse and keyboard, even across several monitors. Every step lands on its own in the card's **Live** panel, and it even works with games and **Roblox Studio** (it holds keys like W and turns the camera with the right button). While it works, a green border surrounds the screen; before sending, deleting, installing, paying for or closing anything, Teire asks you, and you can stop it instantly by pressing `Esc` twice or moving the mouse.
 
 And always:
 
@@ -135,7 +135,7 @@ grok mcp add teire -- "<path to Teire>" mcp
 & "<path to Teire>" connect antigravity
 ```
 
-Agents connect from a computer (Windows and Linux), with an account. Watching an agent live and the new arrows are part of the **New Teire design**.
+Agents connect from a computer (Windows and Linux), with an account.
 
 ## The island
 
@@ -266,7 +266,7 @@ Optional, for those who want to make it their own.
   <img src="docs/img/readme/temas.webp" alt="Six of the Teire Premium themes applied to the Home screen" width="100%">
 </p>
 
-- **19 themes** for the whole app, in collections: Pastel, Vivid, Worlds and the ones made for Teire (**Garden**, **Gold** and **Paper**). Without Premium you can **try them for a minute**.
+- **19 themes** for the whole app, in collections: Pastel, Vivid, Worlds and the ones made for Teire (**Garden**, **Gold** and **Paper**). And if none of them is quite right, **build your own**: 1 to 3 colors, direction and intensity, and share it with a code. Without Premium you can **try them for a minute**.
 - **The golden mark:** Teire's little leaf in gold, on your chip and around your photo.
 - **Colors for your notes**, for the island and for the Teire AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
 - **5 Spaces of your own** instead of 3.
