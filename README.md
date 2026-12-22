@@ -1,66 +1,60 @@
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/portada-quieta.webp">
+  <img src="docs/img/readme/portada.webp" alt="Your Space to build with your people and your agents. Pip comes out of the background, turns into a drop, and the drop becomes a canvas with notes, a board and a chart" width="100%">
+</picture></p>
+
 <p align="center">
-  <img src="docs/img/banner.png" alt="Teire: take care of what's yours. Your day and your people's, all in one place." width="100%">
+  <a href="https://useteire.app/en/#descargar"><img src="docs/img/readme/boton-windows.png" alt="Download for Windows" height="44"></a>
+  <a href="https://github.com/codewtato/teire-descargas/releases/download/android/Teire.apk"><img src="docs/img/readme/boton-android.png" alt="Download the Android APK" height="44"></a>
+  <a href="https://useteire.app/en/iphone/"><img src="docs/img/readme/boton-iphone.png" alt="Install on iPhone" height="44"></a>
+  <a href="https://useteire.app/en/#descargar"><img src="docs/img/readme/boton-linux.png" alt="Download for Linux" height="44"></a>
+</p>
+<p align="center">
+  <a href="https://useteire.app/app/"><img src="docs/img/readme/boton-web.png" alt="Open Teire in the browser" height="44"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Windows-Download-5FD4A0?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y0RUZFNiI%2BPHBhdGggZD0iTTIgNC42IDEwLjYgMy40VjExLjRIMnpNMTEuNiAzLjMgMjIgMlYxMS40SDExLjZ6TTIgMTIuNkgxMC42VjIwLjZMMiAxOS40ek0xMS42IDEyLjZIMjJWMjJMMTEuNiAyMC43eiIvPjwvc3ZnPg%3D%3D&labelColor=151D1A"></a>
-  <a href="https://github.com/codewtato/teire-descargas/releases/download/android/Teire.apk"><img alt="Download the Android APK" src="https://img.shields.io/badge/Android-Download_APK-5FD4A0?style=for-the-badge&logo=android&logoColor=F4EFE6&labelColor=151D1A"></a>
-  <a href="https://useteire.app/en/iphone/"><img alt="Install on iPhone" src="https://img.shields.io/badge/iPhone-Install-5FD4A0?style=for-the-badge&logo=apple&logoColor=F4EFE6&labelColor=151D1A"></a>
-  <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Download for Linux" src="https://img.shields.io/badge/Linux-Download-5FD4A0?style=for-the-badge&logo=linux&logoColor=F4EFE6&labelColor=151D1A"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/codewtato/teire-descargas?label=version&color=5FD4A0&labelColor=151D1A&style=flat-square"></a>
-  <a href="https://github.com/codewtato/teire-descargas/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/codewtato/teire-descargas/total?label=downloads&color=5FD4A0&labelColor=151D1A&style=flat-square"></a>
+  <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/codewtato/teire-descargas?label=version&color=5FD4A0&labelColor=101613&style=flat-square"></a>
+  <a href="https://github.com/codewtato/teire-descargas/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/codewtato/teire-descargas/total?label=downloads&color=5FD4A0&labelColor=101613&style=flat-square"></a>
 </p>
 
 <p align="center">
   <a href="https://useteire.app/en/"><b>useteire.app</b></a> &nbsp;·&nbsp;
-  <a href="#the-space"><b>The Space</b></a> &nbsp;·&nbsp;
-  <a href="#the-island"><b>The island</b></a> &nbsp;·&nbsp;
-  <a href="#everything-else"><b>Everything else</b></a> &nbsp;·&nbsp;
-  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
-  <a href="#faq"><b>FAQ</b></a>
-</p>
-
-<p align="center">
-  <img src="docs/img/readme/espacio.webp" alt="Teire Space: a canvas with notes, a list and a board, with two AI agents working at the same time and a panel showing what each one is doing" width="100%">
+  <a href="#the-space">The Space</a> &nbsp;·&nbsp;
+  <a href="#your-ai-agents">Agents</a> &nbsp;·&nbsp;
+  <a href="#the-island">The island</a> &nbsp;·&nbsp;
+  <a href="#meet-pip">Pip</a> &nbsp;·&nbsp;
+  <a href="#download">Download</a> &nbsp;·&nbsp;
+  <a href="#faq">FAQ</a> &nbsp;·&nbsp;
+  <a href="https://github.com/codewtato/teire-descargas">Español</a>
 </p>
 
 # Teire: your day and your people's, in one place
 
-**Teire** is a **free app to get organized and get things done with your people**. At its heart is **the Space**: a boundless canvas where your group puts everything it needs (notes, lists, kanban boards, tables, files, links), connects it with arrows and works on it together, live. Around it you have your day (tasks, reminders, habits and calendar), chat with your friends, and an **island** at the top of your screen that saves anything in a flash. For **Windows, Linux, Android and iPhone**. Made by an independent creator in Argentina.
+**Teire** is a free app to get organized and get things done with your people. At its heart is **the Space**: a borderless canvas where your group puts everything it needs, connects it with arrows and works on it together, live. Around it are your day, your notes, chat with your friends, and an **island** at the top of your screen that saves whatever you come across.
 
-The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well, like a plant. That's why the little leaf.
+It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made by an independent creator in Argentina.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**The Space**<br>
-A canvas for thinking and planning as a group: everything in sight, linked with arrows and up to date for everyone.
-
-</td>
-<td width="33%" valign="top">
-
-**The island**<br>
-At the top of your screen: it saves what you drag or copy, lets you know what's new and lets you reply without opening the app.
-
-</td>
-<td width="33%" valign="top">
-
-**Your day and your people**<br>
-Tasks, reminders, habits, notes and chat, synced across all your devices. No ads.
-
-</td>
-</tr>
-</table>
+> The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well, like a plant. That's why the little leaf.
 
 ## The Space
 
-**A boundless canvas where your group thinks, plans and works together.** You put each thing where it makes sense, connect it with arrows that say how it relates to the rest, and everyone sees every change the moment it happens. Use it to plan a trip with friends, a school project, a move, your team's next project, or to watch your AI agents code in the open.
+**A borderless canvas where everything clicks.** Chat buries things and documents put them in a line. Here each thing sits where it makes sense, an arrow with a label says how it relates to the rest, and everyone sees every change the moment it happens.
 
-### What you can put in it
+<p align="center">
+  <img src="docs/img/readme/espacio.webp" alt="A Teire Space for planning a trip: a board of who does what, expenses in a chart, a packing list, notes and a calendar, with two friends and two AI agents working at the same time" width="100%">
+</p>
+
+### What it's for
+
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/usos-quieta.webp">
+  <img src="docs/img/readme/usos.webp" alt="Four uses for a Space. Pip turns into a laptop to build a website with agents, a book for a class project, a suitcase for a trip and a house for a big move" width="100%">
+</picture></p>
+
+<details>
+<summary><b>Everything you can put in it</b></summary>
+<br>
 
 | | |
 |---|---|
@@ -78,14 +72,22 @@ Tasks, reminders, habits, notes and chat, synced across all your devices. No ads
 | **Pomodoro** | A timer for everyone, to focus at the same time. |
 | **Drawings** | A pen in any color to mark, underline or sketch a diagram. |
 
-### How it works
+</details>
+
+<details>
+<summary><b>How it works</b></summary>
+<br>
 
 - **Moving around feels natural:** grab the canvas with the hand from anywhere (images, text, lists and tables included), zoom in and out with the wheel, and the **map** takes you to any corner. If you prefer, see everything **as a list**.
-- **Arrows that explain:** connect two things and write what links them: "depends on", "inspired", "example of". Curved, straight or elbow, solid or dotted, with one head, two or none, in any color. The Space reads like a map of ideas.
+- **Arrows that explain:** connect two things and write what links them: "depends on", "inspired", "example of". Curved, straight or elbow, solid or dotted, with one head, two or none, in any color.
 - **Pasting is adding:** paste a YouTube or Spotify link and the video or the music shows up; a link, with its title; plain text, as a note. You can also drag in files from your computer.
 - **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything.
 
-### Together, live
+</details>
+
+<details>
+<summary><b>Together, live</b></summary>
+<br>
 
 - **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge.
 - **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time.
@@ -94,23 +96,40 @@ Tasks, reminders, habits, notes and chat, synced across all your devices. No ads
 - **Invite anyone:** with a **24-hour link** they join with no account and nothing to install. You can also add Teire people or groups.
 - **On your phone too:** on Android and iPhone the Space opens full screen, you move the canvas with your finger and the chat gets the whole screen.
 
-### Why a Space
-
-- **Everything in sight, in one place.** Chat buries things and documents put them in a line. In a Space each thing sits where it makes sense, and one look tells you the whole plan.
-- **Relationships are visible.** An arrow with a label says more than a paragraph explaining what depends on what.
-- **Nobody works on an old version.** What one person changes, everyone sees instantly, and History keeps the rest.
-- **No copying things over.** Your Teire notes go into the Space and stay up to date on their own.
-- **One place for people and agents.** Where your group gets organized is also where your AI agents work, and you watch them do it.
+</details>
 
 You get **3 Spaces of your own** for free and **5 with Premium**, and you can join every Space shared with you.
 
-### With your team of AI agents
+## Your AI agents
 
-Connect **Claude Code, Codex, Grok, Antigravity, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. It reads the Space like a map of ideas: notes, `.md` documents, PDF and Word files, **what your photos show** and **arrows with their labels**. And it builds too: it creates Spaces, notes, lists, sections, **kanban boards, tables, calendars and charts**, writes Markdown documents and HTML pages, adds images and links, and connects it all with arrows.
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/agentes-quieta.webp">
+  <img src="docs/img/readme/agentes.webp" alt="Pip juggles the logos of Claude Code, Codex, Antigravity, Gemini, Grok and Cursor while the team cards change: roles, the split, questions and permissions" width="100%">
+</picture></p>
 
-You watch it work **live, like any other person**: its face and name at the top, its cursor moving to whatever it adds, changes or reads and, on the side, its list of steps. Each step has **Undo**, and **Pause** stops it whenever you want. Everyone else in the Space sees it too.
+Connect **Claude Code, Codex, Grok, Antigravity, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. You watch it **live, like any other person**: its face and name at the top, its cursor moving to whatever it touches and, on the side, its steps. Each step has **Undo**, and **Pause** stops it whenever you want.
 
-**Several agents, one team.** Connect more than one and they get organized right there, where you can see them:
+**Connecting it is one command.** *Profile → AI agents* gives it to you ready to copy:
+
+```
+claude mcp add --scope user teire -- "<path to Teire>" mcp
+grok mcp add teire -- "<path to Teire>" mcp
+& "<path to Teire>" connect antigravity
+```
+
+They connect from a computer (Windows and Linux), with an account.
+
+<details>
+<summary><b>What they read and what they build</b></summary>
+<br>
+
+They read the Space like a map of ideas: notes, `.md` documents, PDF and Word files, **what your photos show** and **arrows with their labels**. And they build too: they create Spaces, notes, lists, sections, **kanban boards, tables, calendars and charts**, write Markdown documents and HTML pages, add images and links, and connect it all with arrows. Everyone else in the Space sees it too.
+
+</details>
+
+<details>
+<summary><b>Several agents, one team</b></summary>
+<br>
 
 - **They know how work is done there:** each Space can have its own **guide** (where things go and what not to touch), and every agent reads it when it joins. You can give an agent a **role**, like a lead who listens to what you ask for and hands out the work. Every agent arrives with a **person's name** and a face of its own, and when the lead runs low on plan, it **hands the role** to whoever has the most left.
 - **They split the work:** with **Split it themselves**, one agent proposes who takes each kanban card and why, you see how much of its plan each one has left, and nobody starts until you accept. If a card already belongs to someone, they leave it alone.
@@ -119,154 +138,169 @@ You watch it work **live, like any other person**: its face and name at the top,
 - **You're in charge:** from an agent's face you can pause it, resume it or remove it (its cards go to another one), and watch **live** what it's testing, with a screenshot of every step. If it goes wrong, stop it with a note; when it's done, step through the replay.
 - **If someone else is needed, they ask you:** an agent can suggest inviting one of your friends, but nobody gets in unless you tap **Invite**.
 
-**Beyond your Space too.** If you let them, agents can run the rest of Teire: your tasks, reminders and habits, your notes and saved items, and messages to your friends. Before writing to anyone, Teire shows you who it's for and what it says, and it only goes out if you tap **Send**.
+</details>
 
-**And on your computer (Beta, Windows).** If you turn it on in **Profile → AI agents → Control your computer**, one agent at a time, an agent can look at your screen and use the mouse and keyboard, even across several monitors. Every step lands on its own in the card's **Live** panel, and it even works with games and **Roblox Studio** (it holds keys like W and turns the camera with the right button). While it works, a green border surrounds the screen; before sending, deleting, installing, paying for or closing anything, Teire asks you, and you can stop it instantly by pressing `Esc` twice or moving the mouse.
+<details>
+<summary><b>Beyond the Space, and on your computer (Beta)</b></summary>
+<br>
 
-And always:
+**In the rest of Teire.** If you let them, agents can run your tasks, reminders and habits, your notes and saved items, and messages to your friends. Before writing to anyone, Teire shows you who it's for and what it says, and it only goes out if you tap **Send**.
 
-- **You're in charge:** it's off by default. In **Profile → AI agents** you choose which Spaces it can open (view only, or view and edit) and what it can do with your notes, your day, your chats and your friends, each one separately. There's also **Full access**, with its warning in red: with it on, an agent can change everything and write in your name without asking you, so use it only with agents you trust. It never sees PIN-protected notes.
+**On your computer (Beta, Windows).** If you turn it on in **Profile → AI agents → Control your computer**, one agent at a time, an agent can look at your screen and use the mouse and keyboard, even across several monitors. Every step lands on its own in the card's **Live** panel, and it even works with games and **Roblox Studio** (it holds keys like W and turns the camera with the right button). While it works, a green border surrounds the screen; before sending, deleting, installing, paying for or closing anything, Teire asks you, and you can stop it instantly by pressing `Esc` twice or moving the mouse.
+
+</details>
+
+<details>
+<summary><b>You decide what they can do</b></summary>
+<br>
+
+- **It's off by default.** In **Profile → AI agents** you choose which Spaces an agent can open (view only, or view and edit) and what it can do with your notes, your day, your chats and your friends, each one separately.
+- **Full access**, with its warning in red: with it on, an agent can change everything and write in your name without asking you, so use it only with agents you trust. It never sees PIN-protected notes.
 - **It stays on your computer:** the agent talks to the Teire you have open, with a key that changes every time you open it.
-- **Connecting it is one command:** Profile → AI agents gives it to you ready to copy. For example, in Claude Code, Grok and Antigravity:
 
-```
-claude mcp add --scope user teire -- "<path to Teire>" mcp
-grok mcp add teire -- "<path to Teire>" mcp
-& "<path to Teire>" connect antigravity
-```
-
-Agents connect from a computer (Windows and Linux), with an account.
+</details>
 
 ## The island
 
-<p align="center">
-  <img src="docs/img/readme/isla-en-accion.gif" alt="The Teire island in action: Pip in the pill, and on hover it opens with Music, Your day, Focus, Your people and more" width="760">
-</p>
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/isla-quieta.webp">
+  <img src="docs/img/readme/isla.webp" alt="Pip jumps into the Teire island at the top center of the screen. The island opens with what your agents need, your day, your music and focus mode, and then closes" width="100%">
+</picture></p>
 
-A black pill that lives at the top center of your screen (**Windows and Linux, with an account**). You're watching a reel, reading an article or looking at a photo: drag it there and it's **saved**.
+It rests quietly at the top center of your screen (**Windows and Linux, with an account**). Watching a reel, reading an article, looking at a photo? Drag it there and it's **saved**. Hover and it opens with your tasks, your friends, your music and whatever your agents are waiting on, without opening the app.
 
-<p align="center">
-  <img src="docs/img/readme/isla-arrastrar.gif" alt="Drag a link to the Teire island at the top center of your screen: it opens with Save and To the shelf, you drop it and it is saved" width="640">
-</p>
+<details>
+<summary><b>Save and reply without breaking your flow</b></summary>
+<br>
 
 - **Drag and drop** a link, text or image from any program: the island opens to catch it.
-- **Copy = save:** copy an Instagram, TikTok or YouTube link and it asks whether to save it, without taking you out of what you're doing (Windows only for now).
+- **Copy = save:** copy an Instagram, TikTok or YouTube link and it asks whether to save it (Windows only for now).
 - **Screenshots:** copy a screenshot and it offers to save it (also Windows only for now).
-- **It notifies you** about messages and reminders right there, and you can **reply to a message from the island** without opening the app: tap a friend (or a group) and the conversation shows up. If something went unseen, a little green light turns on.
-- **Your music** (Spotify, YouTube Music, Apple Music, Deezer, Tidal, VLC and other music apps) stays in view, with the dancing bars; hover and you get **previous, pause and next**, the **album art**, the **lyrics** in time with the song, the **volume** and a **progress bar** you can jump around in. On **Linux** it works with desktop players, such as Spotify (not browsers).
-- **Hover and it opens with tabs, and you choose which to show:** with the settings button (⚙) you turn on and off the ones you want. A fresh install starts with **Today, Focus, Friends, Notes, Saved and Apps**; Reminders, Groups and Alerts join when you want them. In **Reminders** you can **create** one right there (in 10 min, in 1 hour, tonight or tomorrow). In **Today** you see what you have today (with **"Join"** for your video calls) and your habits; in **Friends** you message anyone. All without opening the app.
-- **Scenes:** in Apps you build your own combos, say Minecraft, Discord and Spotify: give them a name, pick the apps and one tap opens them all. If you like, the scene also starts a focus.
-- **Habits with a time:** you check your habits off from the island and, for the ones you give a time, it nudges you at that time with **"Time for…"**, **Done** and **In 30 min**.
-- **Write it your way:** in the notes field you can type something like "che, anotame que mañana tengo un examen" ("note that I have an exam tomorrow") or "recordame el jueves a las 9 llamar al contador" ("remind me Thursday at 9 to call the accountant"), and Teire AI understands it and does it. Anything that isn't a command is saved as a note, and if Teire AI can't (no internet, say), your text is kept as a note: it isn't lost. Teire AI understands Spanish only.
-- **Command bar:** the **Notes** field also searches screens, notes, reminders and friends, and creates a note, a habit or a focus in one tap.
-- **Pip on the pill:** closed, it shows what's most urgent (or the time, if there's nothing) and, the first time you open the island in each session, it greets you.
-- **Focus mode:** pick what you're working on and for how long, and the island keeps the clock. If you want, notifications wait until you finish.
-- **Notes pinned to your desktop:** pull a note or list out of the island and it floats like a sticky note, so you can tick things off.
+- **It notifies you** about messages and reminders right there, and you can **reply to a message from the island**: tap a friend (or a group) and the conversation shows up. If something went unseen, a little green light turns on.
 - **Send things to your phone:** a link, a photo or something you copied reaches your phone in seconds.
-- **Teire AI** answers on the island and, if you turned the voice on, it listens too (Spanish only for now).
+- **Notes pinned to your desktop:** pull a note or list out of the island and it floats like a sticky note, so you can tick things off.
+
+</details>
+
+<details>
+<summary><b>Your day, your music and your scenes</b></summary>
+<br>
+
+- **Tabs your way:** with the settings button (⚙) you turn on and off the ones you want. A fresh install starts with **Today, Focus, Friends, Notes, Saved and Apps**; Reminders, Groups and Alerts join when you want them. In **Reminders** you can **create** one right there (in 10 min, in 1 hour, tonight or tomorrow). In **Today** you see what you have today (with **"Join"** for your video calls) and your habits.
+- **Your music** (Spotify, YouTube Music, Apple Music, Deezer, Tidal, VLC and other music apps) stays in view, with **previous, pause and next**, the **album art**, the **lyrics** in time with the song, the **volume** and a **progress bar** you can jump around in. On **Linux** it works with desktop players, such as Spotify (not browsers).
+- **Focus mode:** pick what you're working on and for how long, and the island keeps the clock. If you want, notifications wait until you finish.
+- **Habits with a time:** you check them off from the island and, for the ones you give a time, it nudges you with **"Time for…"**, **Done** and **In 30 min**.
+- **Scenes:** in Apps you build your own combos, say Minecraft, Discord and Spotify, and one tap opens them all. If you like, the scene also starts a focus.
 - It hides itself when you're in a full-screen game or video.
 
-## Everything else
+</details>
 
-<p align="center">
-  <img src="docs/img/readme/hero.webp" alt="Teire on a Windows PC: the Home screen with Today, With your people and this week, and the island at the top center of the screen" width="100%">
-</p>
+<details>
+<summary><b>Write it your way</b></summary>
+<br>
 
-<table>
-<tr>
-<td width="56%"><img src="docs/img/readme/calendario.webp" alt="Teire calendar with the day's reminders and tasks" width="100%"></td>
-<td width="44%" valign="middle">
+- In the notes field you can type something like "che, anotame que mañana tengo un examen" ("note that I have an exam tomorrow") or "recordame el jueves a las 9 llamar al contador" ("remind me Thursday at 9 to call the accountant"), and **Teire AI** understands it and does it. Anything that isn't a command is saved as a note, and if Teire AI can't (no internet, say), your text is kept as a note: it isn't lost. It also answers on the island and, if you turned the voice on, it listens. Teire AI understands **Spanish only**.
+- That same field is a **command bar**: it searches screens, notes, reminders and friends, and creates a note, a habit or a focus in one tap.
 
-### Your day, in order
-
-**Today** puts your tasks, reminders and events in a single list, and tells you how many things you have today and how many come from your people. A calendar with **Month, Week and Agenda** views. Reminders reach you even with the window closed and repeat until you tap **Done**. With **focus mode** you pick what to work on and notifications wait. Add **habits** (drink water, walk, read or your own): you check them off once a day, Teire counts your **streak** and, if you give one a time, it nudges you. Your habits **sync between your devices**. And what you jot down on the go lands in an **Inbox** to sort out later: Today, This week or Someday.
-
-</td>
-</tr>
-<tr>
-<td width="44%" valign="middle">
-
-### Your people, live
-
-Share a list or a note by their `@username` and watch them fill it in, letter by letter. **With your people** shows the messages you still need to answer, the shared lists that are moving forward, and who's online. The **whiteboard** is a full-screen canvas: you see what others draw while they draw it.
-
-</td>
-<td width="56%"><img src="docs/img/readme/pizarron.webp" alt="Teire whiteboard in full screen with a hand-drawn diagram" width="100%"></td>
-</tr>
-<tr>
-<td width="56%"><img src="docs/img/readme/guardados.webp" alt="Teire Saved: links and text grouped by day" width="100%"></td>
-<td width="44%" valign="middle">
-
-### Save on the fly
-
-Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` or drag them in, and turn them into a note whenever you want. On your phone, **Share → Teire** from any app.
-
-</td>
-</tr>
-<tr>
-<td width="44%" valign="middle">
-
-### And your notes, at a glance
-
-Notes, lists and whiteboards colored by **category**. Pinned ones go on top, and each card tells you how much of a list is left or when the reminder is due. With images, voice notes, places and `[[links]]` between notes.
-
-</td>
-<td width="56%"><img src="docs/img/readme/notas.webp" alt="Teire notes: cards with notes, lists and reminders colored by category" width="100%"></td>
-</tr>
-<tr>
-<td width="56%"><img src="docs/img/readme/ia.webp" alt="Teire AI open in the desktop app" width="100%"></td>
-<td width="44%" valign="middle">
-
-### Just ask for it
-
-On your computer, `Ctrl K` opens the **command bar**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. And if you type a sentence, Teire AI understands it: *"create a grocery list with bread and milk"*, *"remind me tomorrow at 9 and send it to Fede"*, *"tell Fede I'm running late"*. You can also say **"Oye Teire"**: the voice is off by default and you turn it on in Profile → Teire AI. Sharing a note always asks you to confirm. Teire AI works in **Spanish only** for now.
-
-</td>
-</tr>
-<tr>
-<td width="44%" valign="middle">
-
-### Community
-
-A **canvas shared by everyone**, with no owner, r/place style: every day you get a little ink to draw or cover what others made. You see who took part and can open their profile.
-
-</td>
-<td width="56%"><img src="docs/img/readme/comunidad.webp" alt="Teire Community canvas with a drawing made by two people, today's ink and who took part" width="100%"></td>
-</tr>
-</table>
-
-### And more
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Chat, letters and badges.** Messages with photos and attached notes, replies to a specific message, and letters with paper and animation. Badges on your profile and a status: Online, Away, Do not disturb or Invisible.
-
-</td>
-<td width="50%" valign="top">
-
-**Yours and private.** PIN-protected notes are encrypted on your device: not even the server can read them. It works offline and syncs when you're back. Without an account, your notes stay on your computer only.
-
-</td>
-</tr>
-</table>
+</details>
 
 ## Meet Pip
 
-**Pip** is the tiny friend that lives in the island and on your Home. It doesn't talk, so it reads the same in Spanish and English: it changes color and face with whatever happens in your day. It gets amazed when someone writes to you, celebrates your friends' birthdays (you set yours in Profile), gets tired if you go hours without a break and dances when music plays. It has more than fifteen faces and we won't spoil them: you'll find them yourself. Poke it, leave your mouse on it for a bit, or wait and see what it does.
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/pepi-quieta.webp">
+  <img src="docs/img/readme/pepi.webp" alt="Pip goes through five moods: calm, happy, alert, focused and asleep. Each one changes its color, its face and the background" width="100%">
+</picture></p>
 
-> Teire AI, the voice and text assistant, only works in Spanish for now.
+**Pip** lives on your island and on your Home. It doesn't talk, so it reads the same in any language: it changes color and face with whatever happens in your day.
+
+- It gets amazed when someone writes to you, dances when music plays and lets you know when an agent needs you.
+- It celebrates your friends' birthdays (you set yours in Profile) and gets tired if you go hours without a break.
+- It sweats when it's hot and pulls out an umbrella when it rains: you pick your city, and Teire never uses your location.
+- Leave your mouse on it for a bit and see what happens.
+
+It has more than fifteen faces and we won't spoil them all. And if you'd rather have some quiet, you can turn off its sounds, or Pip altogether, in Profile.
+
+## Your day and your people
+
+<p align="center">
+  <img src="docs/img/readme/inicio.webp" alt="The Teire Home: a big Pip, how many things you have today, your week, your habits, your friends and the last things you saved" width="100%">
+</p>
+
+**Home tells you how the day looks:** what's on for today, your week at a glance, your habits, your people and the last things you saved.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/img/readme/notas.webp" alt="Teire notes in the color of their category" width="100%"></td>
+<td width="50%"><img src="docs/img/readme/calendario.webp" alt="Teire calendar with the month's tasks and reminders" width="100%"></td>
+</tr>
+<tr>
+<td valign="top">
+
+**Notes, lists and whiteboards** in the color of their category. With images, voice notes, places and `[[links]]` between notes. Pinned ones go on top, and each list tells you how much is left.
+
+</td>
+<td valign="top">
+
+**A calendar with Month, Week and Agenda.** Reminders reach you even with the window closed and repeat until you tap **Done**.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Your day, in order</b></summary>
+<br>
+
+**Today** puts your tasks, reminders and events in a single list, and tells you how many things you have today and how many come from your people. With **focus mode** you pick what to work on and notifications wait. Add **habits** (drink water, walk, read or your own): you check them off once a day, Teire counts your **streak** and, if you give one a time, it nudges you. Your habits **sync between your devices**. And what you jot down on the go lands in an **Inbox** to sort out later: Today, This week or Someday.
+
+</details>
+
+<details>
+<summary><b>Your people, live</b></summary>
+<br>
+
+Share a list or a note by their `@username` and watch them fill it in, letter by letter. **With your people** shows the messages you still need to answer, the shared lists that are moving forward, and who's online. The **whiteboard** is a full-screen canvas: you see what others draw while they draw it.
+
+**Chat, letters and badges.** Messages with photos and attached notes, replies to a specific message, and letters with paper and animation. Badges on your profile and a status: Online, Away, Do not disturb or Invisible.
+
+**Community.** A canvas shared by everyone, with no owner, r/place style: every day you get a little ink to draw or cover what others made. You see who took part and can open their profile.
+
+</details>
+
+<details>
+<summary><b>Save on the fly</b></summary>
+<br>
+
+Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` or drag them in, and turn them into a note whenever you want. On your phone, **Share → Teire** from any app.
+
+</details>
+
+<details>
+<summary><b>Just ask for it</b></summary>
+<br>
+
+On your computer, `Ctrl K` opens the **command bar**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. And if you type a sentence, Teire AI understands it, in Spanish: *«creá una lista de compras con pan y leche»* ("create a grocery list with bread and milk"), *«mandale a Fede que llego tarde»* ("tell Fede I'm running late"). You can also say **«Oye Teire»**: the voice is off by default and you turn it on in Profile → Teire AI. Sharing a note always asks you to confirm. Teire AI works in **Spanish only** for now.
+
+</details>
+
+<details>
+<summary><b>Yours and private</b></summary>
+<br>
+
+PIN-protected notes are encrypted on your device: not even the server can read them. It works offline and syncs when you're back. Without an account, your notes stay on your computer only.
+
+</details>
 
 ## Teire Premium
 
-Optional, for those who want to make it their own.
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/temas-quieta.webp">
+  <img src="docs/img/readme/temas.webp" alt="The Teire Home goes through the seventeen Premium themes: Aurora, Teire, Cosmos, Watercolor, Ember, Mint, Neon, Peach, Ocean, Metal, Midnight, Lavender, Eclipse, Lit metal, Love, Forest and Sunset" width="100%">
+</picture></p>
 
-<p align="center">
-  <img src="docs/img/readme/temas.webp" alt="Six of the Teire Premium themes applied to the Home screen" width="100%">
-</p>
+Optional, for those who want to make it their own. Everything important is free.
 
-- **19 themes** for the whole app, in collections: Pastel, Vivid, Worlds and the ones made for Teire (**Garden**, **Gold** and **Paper**). And if none of them is quite right, **build your own**: 1 to 3 colors, direction and intensity, and share it with a code. Without Premium you can **try them for a minute**.
+- **17 themes** for the whole app, in light and dark: **Teire**, **Metal**, **Lit metal**, **Ember**, **Watercolor** and twelve gradients that melt and drift slowly (Midnight, Aurora, Cosmos, Neon, Ocean, Forest, Mint, Lavender, Love, Sunset, Peach and Eclipse). And if none of them is quite right, **build your own**: 1 to 3 colors, direction and intensity, and share it with a code. Without Premium you can **try them for a minute**.
 - **The golden mark:** Teire's little leaf in gold, on your chip and around your photo.
 - **Colors for your notes**, for the island and for the Teire AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
 - **5 Spaces of your own** instead of 3.
@@ -276,11 +310,12 @@ You pay with **Mercado Pago** or **PayPal**, and you can **gift it to a friend**
 
 ## Download
 
-<p align="center">
-  <a href="https://github.com/codewtato/teire-descargas/releases/latest"><b>Get the latest version</b></a>
-</p>
+<p align="center"><a href="https://useteire.app/en/#descargar"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/descargar-quieta.webp">
+  <img src="docs/img/readme/descargar.webp" alt="Get it free. It updates itself: pick your system and build your first Space in a minute" width="100%">
+</picture></a></p>
 
-All installers are in the [latest release](https://github.com/codewtato/teire-descargas/releases/latest):
+**[useteire.app](https://useteire.app/en/#descargar)** detects your system and gives you the right installer. If you'd rather pick the file yourself, they're all in the [latest release](https://github.com/codewtato/teire-descargas/releases/latest):
 
 | System | File |
 |---|---|
