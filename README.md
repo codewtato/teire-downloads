@@ -199,7 +199,7 @@ It rests quietly at the top center of your screen (**Windows and Linux, with an 
 <summary><b>Write it your way</b></summary>
 <br>
 
-- In the notes field you can type something like "che, anotame que mañana tengo un examen" ("note that I have an exam tomorrow") or "recordame el jueves a las 9 llamar al contador" ("remind me Thursday at 9 to call the accountant"), and **Teire AI** understands it and does it. Anything that isn't a command is saved as a note, and if Teire AI can't (no internet, say), your text is kept as a note: it isn't lost. It also answers on the island and, if you turned the voice on, it listens. Teire AI understands **Spanish only**.
+- In the notes field you can type something like "che, anotame que mañana tengo un examen" ("note that I have an exam tomorrow") or "recordame el jueves a las 9 llamar al contador" ("remind me Thursday at 9 to call the accountant"), and **Pip AI** understands it and does it. Anything that isn't a command is saved as a note, and if Pip AI can't (no internet, say), your text is kept as a note: it isn't lost. It also answers on the island and, if you turned the voice on, it listens. Pip AI understands **Spanish only**.
 - That same field is a **command bar**: it searches screens, notes, reminders and friends, and creates a note, a habit or a focus in one tap.
 
 </details>
@@ -211,7 +211,7 @@ It rests quietly at the top center of your screen (**Windows and Linux, with an 
   <img src="docs/img/readme/pepi.webp" alt="Pip goes through five moods: calm, happy, alert, focused and asleep. Each one changes its color, its face and the background" width="100%">
 </picture></p>
 
-**Pip** lives on your island and on your Home. It doesn't talk, so it reads the same in any language: it changes color and face with whatever happens in your day.
+**Pip** lives on your island and on your Home. It reads the same in any language: it changes color and face with whatever happens in your day.
 
 - It gets amazed when someone writes to you, dances when music plays and lets you know when an agent needs you.
 - It celebrates your friends' birthdays (you set yours in Profile) and gets tired if you go hours without a break.
@@ -279,7 +279,7 @@ Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` 
 <summary><b>Just ask for it</b></summary>
 <br>
 
-On your computer, `Ctrl K` opens the **command bar**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. And if you type a sentence, Teire AI understands it, in Spanish: *«creá una lista de compras con pan y leche»* ("create a grocery list with bread and milk"), *«mandale a Fede que llego tarde»* ("tell Fede I'm running late"). You can also say **«Oye Teire»**: the voice is off by default and you turn it on in Profile → Teire AI. Sharing a note always asks you to confirm. Teire AI works in **Spanish only** for now.
+On your computer, `Ctrl K` opens the **command bar**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. And if you type a sentence, Pip AI understands it, in Spanish: *«creá una lista de compras con pan y leche»* ("create a grocery list with bread and milk"), *«mandale a Fede que llego tarde»* ("tell Fede I'm running late"). You can also say **«Oye Teire»**: the voice is off by default and you turn it on in Profile → Pip AI. Sharing a note always asks you to confirm. Pip AI works in **Spanish only** for now.
 
 </details>
 
@@ -302,9 +302,9 @@ Optional, for those who want to make it their own. Everything important is free.
 
 - **17 themes** for the whole app, in light and dark: **Teire**, **Metal**, **Lit metal**, **Ember**, **Watercolor** and twelve gradients that melt and drift slowly (Midnight, Aurora, Cosmos, Neon, Ocean, Forest, Mint, Lavender, Love, Sunset, Peach and Eclipse). And if none of them is quite right, **build your own**: 1 to 3 colors, direction and intensity, and share it with a code. Without Premium you can **try them for a minute**.
 - **The golden mark:** Teire's little leaf in gold, on your chip and around your photo.
-- **Colors for your notes**, for the island and for the Teire AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
+- **Colors for your notes**, for the island and for the Pip AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
 - **5 Spaces of your own** instead of 3.
-- **Triple the requests** to Teire AI.
+- **Triple the requests** to Pip AI.
 
 You pay with **Mercado Pago** or **PayPal**, and you can **gift it to a friend** for 1, 3, 6 or 12 months.
 
@@ -325,7 +325,7 @@ You pay with **Mercado Pago** or **PayPal**, and you can **gift it to a friend**
 | **Any Linux** | `Teire_….AppImage` |
 | **Fedora / openSUSE** | `Teire-….rpm` |
 
-Don't want to install anything? [Use it in your browser](https://useteire.app/app/) and sign in with your account, or with Google, Discord or GitHub. The island and Teire AI's voice aren't there, and notifications arrive while the tab is open.
+Don't want to install anything? [Use it in your browser](https://useteire.app/app/) and sign in with your account, or with Google, Discord or GitHub. The island and Pip AI's voice aren't there, and notifications arrive while the tab is open.
 
 ### How to install
 
@@ -359,7 +359,7 @@ Do you sign in with Google, Discord or GitHub? Tap **"Sign in with an email code
 
 To save a link, copy it and tap **Paste** in Saved. If you want to save from Share without opening Teire, set up the shortcut.
 
-The island and Teire AI's voice aren't available on iPhone. All the steps, including the shortcut and what to do if something fails, are in the [iPhone guide](https://useteire.app/en/iphone/).
+The island and Pip AI's voice aren't available on iPhone. All the steps, including the shortcut and what to do if something fails, are in the [iPhone guide](https://useteire.app/en/iphone/).
 </details>
 
 <details>
@@ -400,13 +400,13 @@ No. Without an account your notes stay on your computer only. With an account th
 <details>
 <summary><b>Is it free?</b></summary>
 
-Yes, and everything important is free. Teire Premium is optional: it adds themes, the golden mark, colors for your notes and the island (also in glass), and more Teire AI requests.
+Yes, and everything important is free. Teire Premium is optional: it adds themes, the golden mark, colors for your notes and the island (also in glass), and more Pip AI requests.
 </details>
 
 <details>
 <summary><b>Is Teire available in English?</b></summary>
 
-Yes: the app comes in English and Spanish, and picks the language of your device (change it in Profile → Appearance). Teire AI (voice and text) works in Spanish only for now.
+Yes: the app comes in English and Spanish, and picks the language of your device (change it in Profile → Appearance). Pip AI (voice and text) works in Spanish only for now.
 </details>
 
 <details>
