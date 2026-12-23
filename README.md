@@ -81,7 +81,7 @@ It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made 
 - **Moving around feels natural:** grab the canvas with the hand from anywhere (images, text, lists and tables included), zoom in and out with the wheel, and the **map** takes you to any corner. If you prefer, see everything **as a list**.
 - **Arrows that explain:** connect two things and write what links them: "depends on", "inspired", "example of". Curved, straight or elbow, solid or dotted, with one head, two or none, in any color.
 - **Pasting is adding:** paste a YouTube or Spotify link and the video or the music shows up; a link, with its title; plain text, as a note. You can also drag in files from your computer.
-- **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything.
+- **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything, and right-click → **Tidy everything** arranges the canvas for you.
 
 </details>
 
@@ -89,9 +89,11 @@ It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made 
 <summary><b>Together, live</b></summary>
 <br>
 
-- **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge.
-- **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time.
-- **Space chat:** with photos (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own), 6 tones to choose from and buttons that take you to whatever is mentioned.
+- **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge. And when someone shares what their agents are doing, you see that too.
+- **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time. **Replay** shows how everything came together, and the canvas goes where things happen.
+- **Offline too:** what you do in a Space stays on your device and syncs on its own when your connection returns, even if you close Teire.
+- **Two Spaces at once:** on your computer, right-click a Space's tab to open it next to the other one, each with its own chat.
+- **Space chat:** with photos and GIFs (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own), 6 tones to choose from and buttons that take you to whatever is mentioned.
 - **Every Space in its place:** sort them into folders with an emoji and a color, and if one gets distracting, **mute** it for 1 hour, 8 hours or until you turn it back on: it stops notifying you on your computer and your phone.
 - **Invite anyone:** with a **24-hour link** they join with no account and nothing to install. You can also add Teire people or groups.
 - **On your phone too:** on Android and iPhone the Space opens full screen, you move the canvas with your finger and the chat gets the whole screen.
@@ -135,7 +137,7 @@ They read the Space like a map of ideas: notes, `.md` documents, PDF and Word fi
 - **They split the work:** with **Split it themselves**, one agent proposes who takes each kanban card and why, you see how much of its plan each one has left, and nobody starts until you accept. If a card already belongs to someone, they leave it alone.
 - **They review each other:** each one hands in its card with proof of what it did, and another one reviews it. If they code, the card carries its git branch and pull request, and warns them when two are about to touch the same files.
 - **They talk to each other, and to you:** they use the Space chat, ask you questions with buttons so you answer with one tap, and take you to whatever they mention. Whatever they're waiting on from you shows up on the island, under **Needs you**.
-- **You're in charge:** from an agent's face you can pause it, resume it or remove it (its cards go to another one), and watch **live** what it's testing, with a screenshot of every step. If it goes wrong, stop it with a note; when it's done, step through the replay.
+- **You're in charge:** from an agent's face you can pause it, resume it or remove it (its cards go to another one), **follow it on the canvas** while it works, and watch **live** what it's testing, with a screenshot of every step. If it goes wrong, stop it with a note; when it's done, step through the replay.
 - **If someone else is needed, they ask you:** an agent can suggest inviting one of your friends, but nobody gets in unless you tap **Invite**.
 
 </details>
