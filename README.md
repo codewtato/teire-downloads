@@ -143,6 +143,21 @@ They read the Space like a map of ideas: notes, `.md` documents, PDF and Word fi
 </details>
 
 <details>
+<summary><b>Night shift: they work while you sleep (Premium)</b></summary>
+<br>
+
+Line up cards and your agents work through them one by one. **Your first night is free**; after that, it's part of Premium.
+
+- **Set it up in a minute:** at the top of the board tap **Night shift**, then pick the cards and their order, which agents work, how much of their plan they can use and until what time.
+- **Within your limits:** once an agent reaches its plan cap, it gets no more cards until the plan renews. In Teire they can't delete or share anything, and we ask them not to publish your code. If they're unsure, they leave you the question for the morning and move on to another card.
+- **Wake up to the summary:** approve or send back each card, answer what they asked and watch **the night in 60 seconds**. From your iPhone or your phone's browser too.
+- **It can repeat on its own:** every night, or Monday to Friday.
+
+You set it up on your computer, which has to stay on, with Teire and your agents' chats open. Each agent uses its own plan.
+
+</details>
+
+<details>
 <summary><b>Beyond the Space, and on your computer (Beta)</b></summary>
 <br>
 
@@ -219,6 +234,8 @@ It rests quietly at the top center of your screen (**Windows and Linux, with an 
 - It celebrates your friends' birthdays (you set yours in Profile) and gets tired if you go hours without a break.
 - It sweats when it's hot and pulls out an umbrella when it rains: you pick your city, and Teire never uses your location.
 - Leave your mouse on it for a bit and see what happens.
+
+**And now it has a wardrobe.** Right-click the island → **Dress up Pip**: 11 pieces (beanie, shades, gold chain, crown…) and 12 full outfits in 3D, from oversized to a suit, or let it dress itself by season. It's part of Premium, but in December **the Christmas hat is for everyone**.
 
 It has more than fifteen faces and we won't spoil them all. And if you'd rather have some quiet, you can turn off its sounds, or Pip altogether, in Profile.
 
@@ -302,6 +319,8 @@ PIN-protected notes are encrypted on your device: not even the server can read t
 
 Optional, for those who want to make it their own. Everything important is free.
 
+- **Night shift:** your agents work through the cards you lined up while you sleep, and in the morning you approve each one or send it back. Your first night is free.
+- **Pip's wardrobe:** 11 pieces and 12 outfits in 3D, in several colors.
 - **17 themes** for the whole app, in light and dark: **Teire**, **Metal**, **Lit metal**, **Ember**, **Watercolor** and twelve gradients that melt and drift slowly (Midnight, Aurora, Cosmos, Neon, Ocean, Forest, Mint, Lavender, Love, Sunset, Peach and Eclipse). And if none of them is quite right, **build your own**: 1 to 3 colors, direction and intensity, and share it with a code. Without Premium you can **try them for a minute**.
 - **The golden mark:** Teire's little leaf in gold, on your chip and around your photo.
 - **Colors for your notes**, for the island and for the Pip AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
@@ -402,7 +421,7 @@ No. Without an account your notes stay on your computer only. With an account th
 <details>
 <summary><b>Is it free?</b></summary>
 
-Yes, and everything important is free. Teire Premium is optional: it adds themes, the golden mark, colors for your notes and the island (also in glass), and more Pip AI requests.
+Yes, and everything important is free. Teire Premium is optional: it adds Night shift, Pip's wardrobe, themes, the golden mark, colors for your notes and the island (also in glass), and more Pip AI requests.
 </details>
 
 <details>
