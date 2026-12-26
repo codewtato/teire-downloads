@@ -68,7 +68,7 @@ It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made 
 | **Images and links** | Photos, screenshots and links with their titles. |
 | **Video and music** | Paste a YouTube or Spotify link and it plays inside. Anyone can mute it just for themselves. |
 | **Web pages** | A page open inside a window, on desktop. |
-| **Sections** | They group whatever is inside them and move with it. |
+| **Sections** | They group whatever is inside them and move with it. They arrange themselves into even cards or stay free, and a row at the top takes you from one to the next. |
 | **Pomodoro** | A timer for everyone, to focus at the same time. |
 | **Drawings** | A pen in any color to mark, underline or sketch a diagram. |
 
