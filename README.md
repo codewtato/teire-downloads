@@ -35,7 +35,7 @@
 
 It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made by an independent creator in Argentina.
 
-> The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well, like a plant. That's why the little leaf.
+> The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well. Here, that's your things and your people's.
 
 ## The Space
 
@@ -92,6 +92,7 @@ It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made 
 - **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge. And when someone shares what their agents are doing, you see that too.
 - **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time. **Replay** shows how everything came together, and the canvas goes where things happen.
 - **Offline too:** what you do in a Space stays on your device and syncs on its own when your connection returns, even if you close Teire.
+- **A Space inside another:** link a Space on the canvas or on a board card, see it in miniature and step in with one tap.
 - **Two Spaces at once:** on your computer, right-click a Space's tab to open it next to the other one, each with its own chat.
 - **Space chat:** with photos and GIFs (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own), 6 tones to choose from and buttons that take you to whatever is mentioned.
 - **Every Space in its place:** sort them into folders with an emoji and a color, and if one gets distracting, **mute** it for 1 hour, 8 hours or until you turn it back on: it stops notifying you on your computer and your phone.
@@ -111,7 +112,7 @@ You get **3 Spaces of your own** for free and **5 with Premium**, and you can jo
 
 Connect **Claude Code, Codex, Grok, Antigravity, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. You watch it **live, like any other person**: its face and name at the top, its cursor moving to whatever it touches and, on the side, its steps. Each step has **Undo**, and **Pause** stops it whenever you want.
 
-**Connecting it is one command.** *Profile → AI agents* gives it to you ready to copy:
+**Connecting it is one command.** *Settings → AI agents* gives it to you ready to copy:
 
 ```
 claude mcp add --scope user teire -- "<path to Teire>" mcp
@@ -163,7 +164,7 @@ You set it up on your computer, which has to stay on, with Teire and your agents
 
 **In the rest of Teire.** If you let them, agents can run your tasks, reminders and habits, your notes and saved items, and messages to your friends. Before writing to anyone, Teire shows you who it's for and what it says, and it only goes out if you tap **Send**.
 
-**On your computer (Beta, Windows).** If you turn it on in **Profile → AI agents → Control your computer**, one agent at a time, an agent can look at your screen and use the mouse and keyboard, even across several monitors. Every step lands on its own in the card's **Live** panel, and it even works with games and **Roblox Studio** (it holds keys like W and turns the camera with the right button). While it works, a green border surrounds the screen; before sending, deleting, installing, paying for or closing anything, Teire asks you, and you can stop it instantly by pressing `Esc` twice or moving the mouse.
+**On your computer (Beta, Windows).** If you turn it on in **Settings → AI agents → Control your computer**, one agent at a time, an agent can look at your screen and use the mouse and keyboard, even across several monitors. Every step lands on its own in the card's **Live** panel, and it even works with games and **Roblox Studio** (it holds keys like W and turns the camera with the right button). While it works, a green border surrounds the screen; before sending, deleting, installing, paying for or closing anything, Teire asks you, and you can stop it instantly by pressing `Esc` twice or moving the mouse.
 
 </details>
 
@@ -171,7 +172,7 @@ You set it up on your computer, which has to stay on, with Teire and your agents
 <summary><b>You decide what they can do</b></summary>
 <br>
 
-- **It's off by default.** In **Profile → AI agents** you choose which Spaces an agent can open (view only, or view and edit) and what it can do with your notes, your day, your chats and your friends, each one separately.
+- **It's off by default.** In **Settings → AI agents** you choose which Spaces an agent can open (view only, or view and edit) and what it can do with your notes, your day, your chats and your friends, each one separately.
 - **Full access**, with its warning in red: with it on, an agent can change everything and write in your name without asking you, so use it only with agents you trust. It never sees PIN-protected notes.
 - **It stays on your computer:** the agent talks to the Teire you have open, with a key that changes every time you open it.
 
@@ -228,34 +229,34 @@ It rests quietly at the top center of your screen (**Windows and Linux, with an 
   <img src="docs/img/readme/pepi.webp" alt="Pip goes through five moods: calm, happy, alert, focused and asleep. Each one changes its color, its face and the background" width="100%">
 </picture></p>
 
-**Pip** lives on your island and on your Home. It reads the same in any language: it changes color and face with whatever happens in your day.
+**Pip** lives on your island and on your Home, in 3D. It reads the same in any language: it changes color and face with whatever happens in your day.
 
 - It gets amazed when someone writes to you, dances when music plays and lets you know when an agent needs you.
-- It celebrates your friends' birthdays (you set yours in Profile) and gets tired if you go hours without a break.
+- It celebrates your friends' birthdays (you set yours in Settings) and gets tired if you go hours without a break.
 - It sweats when it's hot and pulls out an umbrella when it rains: you pick your city, and Teire never uses your location.
 - Leave your mouse on it for a bit and see what happens.
 
 **And now it has a wardrobe.** Right-click the island → **Dress up Pip**: 11 pieces (beanie, shades, gold chain, crown…) and 12 full outfits in 3D, from oversized to a suit, or let it dress itself by season. It's part of Premium, but in December **the Christmas hat is for everyone**.
 
-It has more than fifteen faces and we won't spoil them all. And if you'd rather have some quiet, you can turn off its sounds, or Pip altogether, in Profile.
+It has more than fifteen faces and we won't spoil them all. And if you'd rather have some quiet, you can turn off its sounds, or Pip altogether, in Settings.
 
 ## Your day and your people
 
 <p align="center">
-  <img src="docs/img/readme/inicio.webp" alt="The Teire Home: a big Pip, how many things you have today, your week, your habits, your friends and the last things you saved" width="100%">
+  <img src="docs/img/readme/inicio.webp" alt="The Teire Home: Pip in 3D tells you how many things you have today, with your week, today's things and your habits below, all in one list" width="100%">
 </p>
 
-**Home tells you how the day looks:** what's on for today, your week at a glance, your habits, your people and the last things you saved.
+**Home tells you how the day looks:** your week at a glance, what's on for today, your habits, your people and the last things you saved, one below the other. On the left, a slim menu that tucks away when you want more room.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/img/readme/notas.webp" alt="Teire notes in the color of their category" width="100%"></td>
+<td width="50%"><img src="docs/img/readme/notas.webp" alt="Teire notes: categories on the left, the list in the middle and the open note on the right" width="100%"></td>
 <td width="50%"><img src="docs/img/readme/calendario.webp" alt="Teire calendar with the month's tasks and reminders" width="100%"></td>
 </tr>
 <tr>
 <td valign="top">
 
-**Notes, lists and whiteboards** in the color of their category. With images, voice notes, places and `[[links]]` between notes. Pinned ones go on top, and each list tells you how much is left.
+**Notes, lists and whiteboards** sorted by category, with the open note right next to the list. With images, voice notes, places and `[[links]]` between notes. Pinned ones go on top, and each list tells you how much is left.
 
 </td>
 <td valign="top">
@@ -298,7 +299,7 @@ Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` 
 <summary><b>Just ask for it</b></summary>
 <br>
 
-On your computer, `Ctrl K` opens the **command bar**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. And if you type a sentence, Pip AI understands it, in Spanish: *«creá una lista de compras con pan y leche»* ("create a grocery list with bread and milk"), *«mandale a Fede que llego tarde»* ("tell Fede I'm running late"). You can also say **«Oye Teire»**: the voice is off by default and you turn it on in Profile → Pip AI. Sharing a note always asks you to confirm. Pip AI works in **Spanish only** for now.
+On your computer, `Ctrl K` opens the **command palette**: search screens, notes, reminders and friends, or create a note, a habit or a focus without touching the mouse. Press `?` to see every shortcut. And if you type a sentence, Pip AI understands it, in Spanish: *«creá una lista de compras con pan y leche»* ("create a grocery list with bread and milk"), *«mandale a Fede que llego tarde»* ("tell Fede I'm running late"). You can also say **«Oye Teire»**: the voice is off by default and you turn it on in Settings → Pip AI. Sharing a note always asks you to confirm. Pip AI works in **Spanish only** for now.
 
 </details>
 
@@ -321,8 +322,8 @@ Optional, for those who want to make it their own. Everything important is free.
 
 - **Night shift:** your agents work through the cards you lined up while you sleep, and in the morning you approve each one or send it back. Your first night is free.
 - **Pip's wardrobe:** 11 pieces and 12 outfits in 3D, in several colors.
-- **17 themes** for the whole app, in light and dark: **Teire**, **Metal**, **Lit metal**, **Ember**, **Watercolor** and twelve gradients that melt and drift slowly (Midnight, Aurora, Cosmos, Neon, Ocean, Forest, Mint, Lavender, Love, Sunset, Peach and Eclipse). And if none of them is quite right, **build your own**: 1 to 3 colors, direction and intensity, and share it with a code. Without Premium you can **try them for a minute**.
-- **The golden mark:** Teire's little leaf in gold, on your chip and around your photo.
+- **17 themes** for the whole app, in light and dark: **Teire**, **Metal**, **Lit metal**, **Ember**, **Watercolor** and twelve gradients that melt and drift slowly (Midnight, Aurora, Cosmos, Neon, Ocean, Forest, Mint, Lavender, Love, Sunset, Peach and Eclipse). And if none of them is quite right, **build your own**: start from a ready-made palette or hit "Surprise me!", tweak the colors as you watch, and share it with a code. Without Premium you can **try them for a minute**.
+- **Your Premium mark:** the Teire cube, the ring around your photo and your name in a green-to-violet gradient.
 - **Colors for your notes**, for the island and for the Pip AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
 - **5 Spaces of your own** instead of 3.
 - **Triple the requests** to Pip AI.
@@ -421,13 +422,13 @@ No. Without an account your notes stay on your computer only. With an account th
 <details>
 <summary><b>Is it free?</b></summary>
 
-Yes, and everything important is free. Teire Premium is optional: it adds Night shift, Pip's wardrobe, themes, the golden mark, colors for your notes and the island (also in glass), and more Pip AI requests.
+Yes, and everything important is free. Teire Premium is optional: it adds Night shift, Pip's wardrobe, themes, your Premium mark, colors for your notes and the island (also in glass), and more Pip AI requests.
 </details>
 
 <details>
 <summary><b>Is Teire available in English?</b></summary>
 
-Yes: the app comes in English and Spanish, and picks the language of your device (change it in Profile → Appearance). Pip AI (voice and text) works in Spanish only for now.
+Yes: the app comes in English and Spanish, and picks the language of your device (change it in Settings → Appearance). Pip AI (voice and text) works in Spanish only for now.
 </details>
 
 <details>
