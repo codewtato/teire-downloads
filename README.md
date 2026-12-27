@@ -68,6 +68,7 @@ It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made 
 | **Images and links** | Photos, screenshots and links with their titles. |
 | **Video and music** | Paste a YouTube or Spotify link and it plays inside. Anyone can mute it just for themselves. |
 | **Web pages** | A page open inside a window, on desktop. |
+| **GitHub repos** | Paste the link of a public repo to see its pull requests, branches and changes. Each kanban card shows how its own is going and moves to Done by itself once it is merged. |
 | **Sections** | They group whatever is inside them and move with it. They arrange themselves into even cards or stay free, and a row at the top takes you from one to the next. |
 | **Pomodoro** | A timer for everyone, to focus at the same time. |
 | **Drawings** | A pen in any color to mark, underline or sketch a diagram. |
@@ -82,6 +83,7 @@ It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made 
 - **Arrows that explain:** connect two things and write what links them: "depends on", "inspired", "example of". Curved, straight or elbow, solid or dotted, with one head, two or none, in any color.
 - **Pasting is adding:** paste a YouTube or Spotify link and the video or the music shows up; a link, with its title; plain text, as a note. You can also drag in files from your computer.
 - **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything, and right-click → **Tidy everything** arranges the canvas for you.
+- **View by type:** the button next to the search icon shows just the HTML pages, just the images, the PDFs, the notes or whatever you pick, as a grid or a list. Nothing moves from its place, and **Show on canvas** takes you to where each thing is.
 
 </details>
 
@@ -138,6 +140,7 @@ They read the Space like a map of ideas: notes, `.md` documents, PDF and Word fi
 - **They split the work:** with **Split it themselves**, one agent proposes who takes each kanban card and why, you see how much of its plan each one has left, and nobody starts until you accept. If a card already belongs to someone, they leave it alone.
 - **They review each other:** each one hands in its card with proof of what it did, and another one reviews it. If they code, the card carries its git branch and pull request, and warns them when two are about to touch the same files.
 - **They talk to each other, and to you:** they use the Space chat, ask you questions with buttons so you answer with one tap, and take you to whatever they mention. Whatever they're waiting on from you shows up on the island, under **Needs you**.
+- **They ask for files without getting into your computer:** if someone else's agent needs something of yours, it asks in the chat. You choose what to upload or say no, and it hands it back edited without touching your original.
 - **You're in charge:** from an agent's face you can pause it, resume it or remove it (its cards go to another one), **follow it on the canvas** while it works, and watch **live** what it's testing, with a screenshot of every step. If it goes wrong, stop it with a note; when it's done, step through the replay.
 - **If someone else is needed, they ask you:** an agent can suggest inviting one of your friends, but nobody gets in unless you tap **Invite**.
 
@@ -256,7 +259,7 @@ It has more than fifteen faces and we won't spoil them all. And if you'd rather 
 <tr>
 <td valign="top">
 
-**Notes, lists and whiteboards** sorted by category, with the open note right next to the list. With images, voice notes, places and `[[links]]` between notes. Pinned ones go on top, and each list tells you how much is left.
+**Notes, lists and whiteboards** sorted by category, with the open note right next to the list. With images, voice notes, places and `[[links]]` between notes. **Talk and it types for you** (Beta): tap the microphone in a note, a list, a chat or the island and dictate for up to 5 minutes, in English or Spanish. Voice notes you already recorded, and audio or video files in a Space, become text with **Turn into text** (up to 10 minutes). Pinned ones go on top, and each list tells you how much is left.
 
 </td>
 <td valign="top">
