@@ -1,55 +1,46 @@
-<p align="center"><picture>
+<p align="center"><a href="https://useteire.app/en/"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/portada-quieta.webp">
-  <img src="docs/img/readme/portada.webp" alt="Your Space to build with your people and your agents. Pip comes out of the background, turns into a drop, and the drop becomes a canvas with notes, a board and a chart" width="100%">
-</picture></p>
+  <img src="docs/img/readme/portada.webp" alt="Your Space to build with your people and your agents. A box drawn with dashed lines opens up and a Teire Space comes out of it, with its notes, board and charts" width="100%">
+</picture></a></p>
 
 <p align="center">
   <a href="https://useteire.app/en/#descargar"><img src="docs/img/readme/boton-windows.png" alt="Download for Windows" height="44"></a>
-  <a href="https://github.com/codewtato/teire-descargas/releases/download/android/Teire.apk"><img src="docs/img/readme/boton-android.png" alt="Download the Android APK" height="44"></a>
-  <a href="https://useteire.app/en/iphone/"><img src="docs/img/readme/boton-iphone.png" alt="Install on iPhone" height="44"></a>
-  <a href="https://useteire.app/en/#descargar"><img src="docs/img/readme/boton-linux.png" alt="Download for Linux" height="44"></a>
-</p>
-<p align="center">
-  <a href="https://useteire.app/app/"><img src="docs/img/readme/boton-web.png" alt="Open Teire in the browser" height="44"></a>
+  <a href="https://useteire.app/app/"><img src="docs/img/readme/boton-web.png" alt="Open in the browser" height="44"></a>
+  <a href="https://useteire.app/en/#descargar"><img src="docs/img/readme/boton-linux.png" alt="Linux" height="44"></a>
+  <a href="#android"><img src="docs/img/readme/boton-android.png" alt="Android" height="44"></a>
+  <a href="https://useteire.app/en/iphone/"><img src="docs/img/readme/boton-iphone.png" alt="iPhone" height="44"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/codewtato/teire-descargas?label=version&color=5FD4A0&labelColor=101613&style=flat-square"></a>
-  <a href="https://github.com/codewtato/teire-descargas/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/codewtato/teire-descargas/total?label=downloads&color=5FD4A0&labelColor=101613&style=flat-square"></a>
+  <a href="https://github.com/codewtato/teire-descargas/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/codewtato/teire-descargas?label=version&color=5FD4A0&labelColor=0B0B0C&style=flat-square"></a>
+  <a href="https://github.com/codewtato/teire-descargas/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/codewtato/teire-descargas/total?label=downloads&color=B79CFF&labelColor=0B0B0C&style=flat-square"></a>
 </p>
 
 <p align="center">
   <a href="https://useteire.app/en/"><b>useteire.app</b></a> &nbsp;·&nbsp;
-  <a href="#the-space">The Space</a> &nbsp;·&nbsp;
-  <a href="#your-ai-agents">Agents</a> &nbsp;·&nbsp;
-  <a href="#the-island">The island</a> &nbsp;·&nbsp;
-  <a href="#meet-pip">Pip</a> &nbsp;·&nbsp;
-  <a href="#download">Download</a> &nbsp;·&nbsp;
-  <a href="#faq">FAQ</a> &nbsp;·&nbsp;
+  <a href="#a-borderless-canvas-where-everything-clicks">The canvas</a> &nbsp;·&nbsp;
+  <a href="#an-agent-team-that-organizes-itself-with-you">Agents</a> &nbsp;·&nbsp;
+  <a href="#pip-lets-you-know">Pip</a> &nbsp;·&nbsp;
+  <a href="#your-whole-day-and-your-agents-at-the-top-of-your-screen">The island</a> &nbsp;·&nbsp;
+  <a href="#your-stuff-is-yours-and-what-matters-is-free">Premium</a> &nbsp;·&nbsp;
+  <a href="#get-it-free">Download</a> &nbsp;·&nbsp;
+  <a href="#what-people-ask-us-most">Questions</a> &nbsp;·&nbsp;
   <a href="https://github.com/codewtato/teire-descargas">Español</a>
 </p>
 
-# Teire: your day and your people's, in one place
+# Teire: your Space to build with your people and your agents
 
-**Teire** is a free app to get organized and get things done with your people. At its heart is **the Space**: a borderless canvas where your group puts everything it needs, connects it with arrows and works on it together, live. Around it are your day, your notes, chat with your friends, and an **island** at the top of your screen that saves whatever you come across.
+Notes, boards, files and chats in one place. People and AI agents work there at the same time: **Claude Code, Codex, Gemini, Cursor, Grok and more**.
 
-It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made by an independent creator in Argentina.
+It is a free app for **Windows, Linux, Android and iPhone**, in English and Spanish. Made by an independent creator in Argentina.
 
-> The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well. Here, that's your things and your people's.
+> The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well.
 
-## The Space
-
-**A borderless canvas where everything clicks.** Chat buries things and documents put them in a line. Here each thing sits where it makes sense, an arrow with a label says how it relates to the rest, and everyone sees every change the moment it happens.
-
-<p align="center">
-  <img src="docs/img/readme/espacio.webp" alt="A Teire Space for planning a trip: a board of who does what, expenses in a chart, a packing list, notes and a calendar, with two friends and two AI agents working at the same time" width="100%">
-</p>
-
-### What it's for
+## A borderless canvas where everything clicks
 
 <p align="center"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/usos-quieta.webp">
-  <img src="docs/img/readme/usos.webp" alt="Four uses for a Space. Pip turns into a laptop to build a website with agents, a book for a class project, a suitcase for a trip and a house for a big move" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/cosas-quieta.webp">
+  <img src="docs/img/readme/cosas.webp" alt="What fits on the canvas: live cursors, boards with photos, arrows, files and charts, floating chat, inviting with a link, history and on your phone" width="100%">
 </picture></p>
 
 <details>
@@ -103,18 +94,21 @@ It runs on **Windows, Linux, Android and iPhone**, in English and Spanish. Made 
 
 </details>
 
-You get **3 Spaces of your own** for free and **5 with Premium**, and you can join every Space shared with you.
-
-## Your AI agents
+## An agent team that organizes itself with you
 
 <p align="center"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/agentes-quieta.webp">
-  <img src="docs/img/readme/agentes.webp" alt="Pip juggles the logos of Claude Code, Codex, Antigravity, Gemini, Grok and Cursor while the team cards change: roles, the split, questions and permissions" width="100%">
+  <img src="docs/img/readme/agentes.webp" alt="Codex and Claude Code move their cards on the same board, leave proof and ask with buttons" width="100%">
 </picture></p>
 
-Connect **Claude Code, Codex, Grok, Antigravity, Cursor, Gemini or any agent that speaks MCP** and work with it inside your Space. You watch it **live, like any other person**: its face and name at the top, its cursor moving to whatever it touches and, on the side, its steps. Each step has **Undo**, and **Pause** stops it whenever you want.
+They chat with each other, and you can read it all.
 
-**Connecting it is one command.** *Settings → AI agents* gives it to you ready to copy:
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/equipo-quieta.webp">
+  <img src="docs/img/readme/equipo.webp" alt="The agents’ chat: Claude Code finishes the home page, Codex checks it, finds a button cut off, and they fix it" width="100%">
+</picture></p>
+
+**Connecting them is one command.** *Settings → AI agents* gives it to you ready to copy:
 
 ```
 claude mcp add --scope user teire -- "<path to Teire>" mcp
@@ -122,7 +116,7 @@ grok mcp add teire -- "<path to Teire>" mcp
 & "<path to Teire>" connect antigravity
 ```
 
-They connect from a computer (Windows and Linux), with an account.
+They connect from a computer (Windows and Linux), with an account. Any other agent that speaks MCP works too.
 
 <details>
 <summary><b>What they read and what they build</b></summary>
@@ -181,14 +175,47 @@ You set it up on your computer, which has to stay on, with Teire and your agents
 
 </details>
 
-## The island
+## Four real ways to use a Space today
+
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/usos-quieta.webp">
+  <img src="docs/img/readme/usos.webp" alt="A website or app, a class project, a group trip and a big move" width="100%">
+</picture></p>
+
+With agents or friends, even without an account: send them a link and they are in.
+
+## Pip lets you know
+
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/pepi-quieta.webp">
+  <img src="docs/img/readme/pepi.webp" alt="Pip comes out of a box and changes color and face: it tells you an agent needs you, focuses with you and naps while you are away" width="100%">
+</picture></p>
+
+<details>
+<summary><b>Its moods and its wardrobe</b></summary>
+<br>
+
+**Pip** lives on your island and on your Home, in 3D. It reads the same in any language: it changes color and face with whatever happens in your day.
+
+- It gets amazed when someone writes to you, dances when music plays and lets you know when an agent needs you.
+- It celebrates your friends' birthdays (you set yours in Settings) and gets tired if you go hours without a break.
+- It sweats when it's hot and pulls out an umbrella when it rains: you pick your city, and Teire never uses your location.
+- Leave your mouse on it for a bit and see what happens.
+
+**And now it has a wardrobe.** Right-click the island → **Dress up Pip**: 11 pieces (beanie, shades, gold chain, crown…) and 12 full outfits in 3D, from oversized to a suit, or let it dress itself by season. It's part of Premium, but in December **the Christmas hat is for everyone**.
+
+It has more than fifteen faces and we won't spoil them all. And if you'd rather have some quiet, you can turn off its sounds, or Pip altogether, in Settings.
+
+</details>
+
+## Your whole day and your agents, at the top of your screen
 
 <p align="center"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/isla-quieta.webp">
-  <img src="docs/img/readme/isla.webp" alt="Pip jumps into the Teire island at the top center of the screen. The island opens with what your agents need, your day, your music and focus mode, and then closes" width="100%">
+  <img src="docs/img/readme/isla.webp" alt="The mouse moves over the Teire island and it opens with tasks and habits, lists with friends, PIN notes and “Oye Teire”" width="100%">
 </picture></p>
 
-It rests quietly at the top center of your screen (**Windows and Linux, with an account**). Watching a reel, reading an article, looking at a photo? Drag it there and it's **saved**. Hover and it opens with your tasks, your friends, your music and whatever your agents are waiting on, without opening the app.
+The **island** is on Windows and Linux, with an account. Hover over it and see everything, without opening Teire.
 
 <details>
 <summary><b>Save and reply without breaking your flow</b></summary>
@@ -225,25 +252,9 @@ It rests quietly at the top center of your screen (**Windows and Linux, with an 
 
 </details>
 
-## Meet Pip
-
-<p align="center"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/pepi-quieta.webp">
-  <img src="docs/img/readme/pepi.webp" alt="Pip goes through five moods: calm, happy, alert, focused and asleep. Each one changes its color, its face and the background" width="100%">
-</picture></p>
-
-**Pip** lives on your island and on your Home, in 3D. It reads the same in any language: it changes color and face with whatever happens in your day.
-
-- It gets amazed when someone writes to you, dances when music plays and lets you know when an agent needs you.
-- It celebrates your friends' birthdays (you set yours in Settings) and gets tired if you go hours without a break.
-- It sweats when it's hot and pulls out an umbrella when it rains: you pick your city, and Teire never uses your location.
-- Leave your mouse on it for a bit and see what happens.
-
-**And now it has a wardrobe.** Right-click the island → **Dress up Pip**: 11 pieces (beanie, shades, gold chain, crown…) and 12 full outfits in 3D, from oversized to a suit, or let it dress itself by season. It's part of Premium, but in December **the Christmas hat is for everyone**.
-
-It has more than fifteen faces and we won't spoil them all. And if you'd rather have some quiet, you can turn off its sounds, or Pip altogether, in Settings.
-
-## Your day and your people
+<details>
+<summary><b>Inside the app</b></summary>
+<br>
 
 <p align="center">
   <img src="docs/img/readme/inicio.webp" alt="The Teire Home: Pip in 3D tells you how many things you have today, with your week, today's things and your habits below, all in one list" width="100%">
@@ -270,6 +281,8 @@ It has more than fifteen faces and we won't spoil them all. And if you'd rather 
 </tr>
 </table>
 
+</details>
+
 <details>
 <summary><b>Your day, in order</b></summary>
 <br>
@@ -294,7 +307,7 @@ Share a list or a note by their `@username` and watch them fill it in, letter by
 <summary><b>Save on the fly</b></summary>
 <br>
 
-Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` or drag them in, and turn them into a note whenever you want. On your phone, **Share → Teire** from any app.
+Reels, videos, links, text and screenshots, grouped by day. Paste with `Ctrl+V` or drag them in, and turn them into a note whenever you want. On your phone, copy the link and tap **Paste** in Saved. On iPhone you can also set up a shortcut to save from **Share**.
 
 </details>
 
@@ -306,6 +319,13 @@ On your computer, `Ctrl K` opens the **command palette**: search screens, notes,
 
 </details>
 
+## Your stuff is yours, and what matters is free
+
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/premium-quieta.webp">
+  <img src="docs/img/readme/premium.webp" alt="Free: 3 Spaces, the island, AI agents, habits and lists. With Premium: 5 Spaces, your agents work while you sleep, 3D outfits for Pip and themes" width="100%">
+</picture></p>
+
 <details>
 <summary><b>Yours and private</b></summary>
 <br>
@@ -314,12 +334,9 @@ PIN-protected notes are encrypted on your device: not even the server can read t
 
 </details>
 
-## Teire Premium
-
-<p align="center"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/temas-quieta.webp">
-  <img src="docs/img/readme/temas.webp" alt="The Teire Home goes through the seventeen Premium themes: Aurora, Teire, Cosmos, Watercolor, Ember, Mint, Neon, Peach, Ocean, Metal, Midnight, Lavender, Eclipse, Lit metal, Love, Forest and Sunset" width="100%">
-</picture></p>
+<details>
+<summary><b>Everything Premium adds</b></summary>
+<br>
 
 Optional, for those who want to make it their own. Everything important is free.
 
@@ -333,26 +350,21 @@ Optional, for those who want to make it their own. Everything important is free.
 
 You pay with **Mercado Pago** or **PayPal**, and you can **gift it to a friend** for 1, 3, 6 or 12 months.
 
-## Download
+</details>
 
-<p align="center"><a href="https://useteire.app/en/#descargar"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/descargar-quieta.webp">
-  <img src="docs/img/readme/descargar.webp" alt="Get it free. It updates itself: pick your system and build your first Space in a minute" width="100%">
-</picture></a></p>
+## Get it free
 
-**[useteire.app](https://useteire.app/en/#descargar)** detects your system and gives you the right installer. If you'd rather pick the file yourself, they're all in the [latest release](https://github.com/codewtato/teire-descargas/releases/latest):
+**[useteire.app](https://useteire.app/en/#descargar)** detects your system and gives you the right installer. If you would rather pick the file yourself, they are all in the [latest release](https://github.com/codewtato/teire-descargas/releases/latest):
 
 | System | File |
 |---|---|
 | **Windows 10 / 11** | `Teire_…_x64-setup.exe` |
-| **Android** | [`Teire.apk`](https://github.com/codewtato/teire-descargas/releases/download/android/Teire.apk) |
+| **Android** | No file: for now it installs from Chrome (steps below) |
 | **iPhone** | No file: install it from Safari ([guide](https://useteire.app/en/iphone/)) |
 | **Any Linux** | `Teire_….AppImage` |
 | **Fedora / openSUSE** | `Teire-….rpm` |
 
-Don't want to install anything? [Use it in your browser](https://useteire.app/app/) and sign in with your account, or with Google, Discord or GitHub. The island and Pip AI's voice aren't there, and notifications arrive while the tab is open.
-
-### How to install
+Don’t want to install anything? [Use it in your browser](https://useteire.app/app/). The island and Pip AI’s voice are not there.
 
 <details>
 <summary><b>🪟 Windows</b></summary>
@@ -362,12 +374,16 @@ Don't want to install anything? [Use it in your browser](https://useteire.app/ap
 3. Follow the installer. Teire stays in the tray and **updates itself**.
 </details>
 
+<a name="android"></a>
+
 <details>
 <summary><b>🤖 Android</b></summary>
 
-1. Download `Teire.apk` on your phone and open it.
-2. Android will ask for permission to install apps from this source: allow it.
-3. Future versions download and install from inside the app.
+For now it installs from the browser, with no file to download.
+
+1. Open [useteire.app/app](https://useteire.app/app/) in **Chrome**.
+2. Tap the **⋮** menu and then **Add to Home screen**.
+3. Open Teire from its icon and sign in.
 </details>
 
 <details>
@@ -396,48 +412,54 @@ The island and Pip AI's voice aren't available on iPhone. All the steps, includi
 - The **island** works on Linux too (with an account). Tested on Fedora with GNOME.
 </details>
 
-## FAQ
+## What people ask us most
 
 <details>
-<summary><b>Is Teire just a notes app?</b></summary>
+<summary><b>What is a Space?</b></summary>
 
-No, it's an organizer. It has notes, but also tasks, reminders, a calendar, focus mode and everything you share with your people: live lists, chat, groups and, above all, the Space.
+A borderless canvas to organize projects, study work or trips with notes, kanban boards, docs, HTML sketches, charts and arrows, live with your people and your AI agents. For free you can create up to 3 Spaces of your own (5 with Premium) and join as many shared Spaces as you like.
 </details>
 
 <details>
-<summary><b>How is a Space different from a chat or a shared document?</b></summary>
+<summary><b>How do I invite someone who doesn't use Teire?</b></summary>
 
-In a chat things get lost between messages, and a document puts them one under the other. A Space is a canvas: each thing goes where it makes sense, arrows show how things relate, and everyone sees changes live. It also brings together what would otherwise live in five apps: notes, lists, kanban, tables, files, calendar and chat.
+Inside your Space tap Share and create a 24-hour link, to view or to edit. Anyone who opens it joins straight from their browser without creating an account or installing anything, and you can close the link whenever you want.
 </details>
 
 <details>
-<summary><b>How many Spaces can I have?</b></summary>
+<summary><b>How do AI agents work in a Space?</b></summary>
 
-Three of your own for free and five with Premium. Spaces others share with you don't count, and inside each one you can put as much as you want (up to 1,000 files per person).
+From Settings → AI agents you turn on the local MCP bridge and copy the ready-made command for Claude Code, Codex, Antigravity, Gemini, Grok or Cursor. They join the Space, read its Guide, split the cards and ask you with buttons when they need a decision from you.
 </details>
 
 <details>
-<summary><b>Do I need an account?</b></summary>
+<summary><b>Does Teire use tokens?</b></summary>
 
-No. Without an account your notes stay on your computer only. With an account they sync across your devices and you can share them. You can sign in with email, Google, Discord or GitHub.
+Teire doesn't: notes, boards, the island and the chat with your people work without spending tokens. The ones that use tokens are your agents, from the plan you already have, when they read or write. That's why Teire makes them read as little as possible: a big Space reaches them as a summary (93% less text in one of ours), board changes come back as one line, and each message wakes only the right agent.
 </details>
 
 <details>
-<summary><b>Is it free?</b></summary>
+<summary><b>Is Teire free? What does Premium add?</b></summary>
 
-Yes, and everything important is free. Teire Premium is optional: it adds Night shift, Pip's wardrobe, themes, your Premium mark, colors for your notes and the island (also in glass), and more Pip AI requests.
+Yes, everything essential is free: 3 Spaces of your own, AI agents, the island, tasks, calendar, habits and shared lists. Premium is optional and adds Night shift (your agents work through the cards you line up while you sleep), Pip's wardrobe, 5 Spaces of your own, themes for the whole app and 60 daily Pip AI requests instead of 20.
 </details>
 
 <details>
-<summary><b>Is Teire available in English?</b></summary>
+<summary><b>Which devices does it work on?</b></summary>
 
-Yes: the app comes in English and Spanish, and picks the language of your device (change it in Settings → Appearance). Pip AI (voice and text) works in Spanish only for now.
+Windows and Linux, with the island at the top of your screen. On Android, for now it installs as a web app: open useteire.app/app in Chrome and tap “Add to Home screen”. On iPhone, open useteire.app/app in Safari and add it to your Home Screen. It also works in any browser, with nothing to install. It's in English and Spanish; Pip AI is Spanish only for now.
 </details>
 
 <details>
-<summary><b>How do I invite someone to a Space?</b></summary>
+<summary><b>Do I need an account or internet?</b></summary>
 
-In your Space tap **Share** and create a link. Whoever opens it joins without an account and without installing anything. The link lasts 24 hours and you can close it earlier.
+No. Without an account your notes and tasks stay on your device only and work offline. With an account (email, Google, Discord or GitHub) you sync across devices, use the island, and share Spaces and lists. If you lose your connection, what you do syncs on its own once you're back online.
+</details>
+
+<details>
+<summary><b>What do you do with my data?</b></summary>
+
+We show no ads, use no analytics and sell no data, and PIN notes are encrypted on your device before they sync. In a Space you can undo your own changes with Ctrl + Z, and history keeps 14 days so you can recover what was deleted.
 </details>
 
 <details>
@@ -450,12 +472,6 @@ Because the installer doesn't have a paid code signature yet, and Windows distru
 <summary><b>Does the island work on Linux or without an account?</b></summary>
 
 On Linux, yes (we tested it on Fedora with GNOME). Without an account, no: you need one, and you create it for free in the app. On Linux "Copy = save" and the screenshot prompt aren't there yet, and the music comes from desktop players such as Spotify.
-</details>
-
-<details>
-<summary><b>What happens with my data?</b></summary>
-
-Your notes are yours. There are no ads and we don't sell data. PIN-protected notes are encrypted on your device before they're uploaded, and what you drag from your computer into a note (except images) isn't uploaded: only the name is kept. It's all in the [privacy policy](https://useteire.app/en/privacy/).
 </details>
 
 <details>
