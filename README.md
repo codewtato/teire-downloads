@@ -94,6 +94,20 @@ It is a free app for **Windows, Linux, Android and iPhone**, in English and Span
 
 </details>
 
+<details>
+<summary><b>Show your work to a client (new)</b></summary>
+<br>
+
+- **Every client gets their own Space.** Send them a link and they join from the browser, with no account and nothing to install.
+- **They see everything you put there**, except what you keep in the **“Only you”** section and what your agents made, which shows only if you want it to. **“View as client”** shows you exactly what they see.
+- **Ask them to approve something:** they tap “Approve” or ask for a change, and that change lands on your board as a card.
+- **A chat with the client**, separate from your team chat.
+- **Bring things from your other Spaces** by dragging them: they are copied, and the original stays where it was.
+
+You can have **3 clients** for free and **10** with Premium. They don't count toward your other Spaces. For now it's in the [web version](https://useteire.app/app/); it reaches the app with the next release.
+
+</details>
+
 ## An agent team that organizes itself with you
 
 <p align="center"><picture>
@@ -346,6 +360,7 @@ Optional, for those who want to make it their own. Everything important is free.
 - **Your Premium mark:** the Teire cube, the ring around your photo and your name in a green-to-violet gradient.
 - **Colors for your notes**, for the island and for the Pip AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
 - **5 Spaces of your own** instead of 3.
+- **10 clients** instead of 3, each with their own Space.
 - **Triple the requests** to Pip AI.
 
 You pay with **Mercado Pago** or **PayPal**, and you can **gift it to a friend** for 1, 3, 6 or 12 months.
