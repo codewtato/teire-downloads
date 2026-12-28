@@ -456,7 +456,7 @@ Teire doesn't: notes, boards, the island and the chat with your people work with
 <details>
 <summary><b>Is Teire free? What does Premium add?</b></summary>
 
-Yes, everything essential is free: 3 Spaces of your own, AI agents, the island, tasks, calendar, habits and shared lists. Premium is optional and adds Night shift (your agents work through the cards you line up while you sleep), Pip's wardrobe, 5 Spaces of your own, themes for the whole app and 60 daily Pip AI requests instead of 20.
+Yes, everything essential is free: 3 Spaces of your own, 3 clients to show your work to, AI agents, the island, tasks, calendar, habits and shared lists. Premium is optional and adds Night shift (your agents work through the cards you line up while you sleep), Pip's wardrobe, 5 Spaces of your own, up to 10 clients, themes for the whole app and 60 daily Pip AI requests instead of 20.
 </details>
 
 <details>
