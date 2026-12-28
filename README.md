@@ -1,6 +1,6 @@
 <p align="center"><a href="https://useteire.app/en/"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/portada-quieta.webp">
-  <img src="docs/img/readme/portada.webp" alt="Your Space to build with your people and your agents. A box drawn with dashed lines opens up and a Teire Space comes out of it, with its notes, board and charts" width="100%">
+  <img src="docs/img/readme/portada.webp" alt="Create with your people and your agents, all at once. A box drawn with dashed lines opens up and a Teire Space comes out of it, with its notes, board and charts" width="100%">
 </picture></a></p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://useteire.app/en/"><b>useteire.app</b></a> &nbsp;·&nbsp;
-  <a href="#a-borderless-canvas-where-everything-clicks">The canvas</a> &nbsp;·&nbsp;
+  <a href="#everything-fits-in-a-space">The Space</a> &nbsp;·&nbsp;
   <a href="#an-agent-team-that-organizes-itself-with-you">Agents</a> &nbsp;·&nbsp;
   <a href="#pip-lets-you-know">Pip</a> &nbsp;·&nbsp;
   <a href="#your-whole-day-and-your-agents-at-the-top-of-your-screen">The island</a> &nbsp;·&nbsp;
@@ -28,19 +28,21 @@
   <a href="https://github.com/codewtato/teire-descargas">Español</a>
 </p>
 
-# Teire: your Space to build with your people and your agents
+# Teire: create with your people and your agents, all at once
 
-Notes, boards, files and chats in one place. People and AI agents work there at the same time: **Claude Code, Codex, Gemini, Cursor, Grok and more**.
+Notes, boards, files and chats in one place, for people and AI agents: **Claude Code, Codex, Gemini, Cursor, Grok and more**. What one does, everyone sees right away.
 
 It is a free app for **Windows, Linux, Android and iPhone**, in English and Spanish. Made by an independent creator in Argentina.
 
 > The name comes from the Japanese 手入れ (*teire*): caring for something and keeping it well.
 
-## A borderless canvas where everything clicks
+## Everything fits in a Space
+
+A Space never ends. Make one for each thing: a job, a trip, a class. Put whatever you want wherever you want, and bring in your people and your agents.
 
 <p align="center"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/readme/cosas-quieta.webp">
-  <img src="docs/img/readme/cosas.webp" alt="What fits on the canvas: live cursors, boards with photos, arrows, files and charts, floating chat, inviting with a link, history and on your phone" width="100%">
+  <img src="docs/img/readme/cosas.webp" alt="What fits in a Space: live cursors, boards with photos, arrows, files and charts, floating chat, inviting with a link, history and on your phone" width="100%">
 </picture></p>
 
 <details>
@@ -70,10 +72,10 @@ It is a free app for **Windows, Linux, Android and iPhone**, in English and Span
 <summary><b>How it works</b></summary>
 <br>
 
-- **Moving around feels natural:** grab the canvas with the hand from anywhere (images, text, lists and tables included), zoom in and out with the wheel, and the **map** takes you to any corner. If you prefer, see everything **as a list**.
+- **Moving around feels natural:** grab the Space with the hand from anywhere (images, text, lists and tables included), zoom in and out with the wheel, and the **map** takes you to any corner. If you prefer, see everything **as a list**.
 - **Arrows that explain:** connect two things and write what links them: "depends on", "inspired", "example of". Curved, straight or elbow, solid or dotted, with one head, two or none, in any color.
 - **Pasting is adding:** paste a YouTube or Spotify link and the video or the music shows up; a link, with its title; plain text, as a note. You can also drag in files from your computer.
-- **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything, and right-click → **Tidy everything** arranges the canvas for you.
+- **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything, and right-click → **Tidy everything** arranges the Space for you.
 - **View by type:** the button next to the search icon shows just the HTML pages, just the images, the PDFs, the notes or whatever you pick, as a grid or a list. Nothing moves from its place, and **Show on canvas** takes you to where each thing is.
 
 </details>
@@ -83,14 +85,14 @@ It is a free app for **Windows, Linux, Android and iPhone**, in English and Span
 <br>
 
 - **You see others at work:** their cursors, what they type and every change as it happens. If two people type at once, the changes merge. And when someone shares what their agents are doing, you see that too.
-- **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time. **Replay** shows how everything came together, and the canvas goes where things happen.
+- **Nothing gets lost:** you see who did what, and **History** brings back what was removed or takes you back in time. **Replay** shows how everything came together, and the view goes where things happen.
 - **Offline too:** what you do in a Space stays on your device and syncs on its own when your connection returns, even if you close Teire.
-- **A Space inside another:** link a Space on the canvas or on a board card, see it in miniature and step in with one tap.
+- **A Space inside another:** link a Space inside another one or on a board card, see it in miniature and step in with one tap.
 - **Two Spaces at once:** on your computer, right-click a Space's tab to open it next to the other one, each with its own chat.
 - **Space chat:** with photos and GIFs (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own), 6 tones to choose from and buttons that take you to whatever is mentioned.
 - **Every Space in its place:** sort them into folders with an emoji and a color, and if one gets distracting, **mute** it for 1 hour, 8 hours or until you turn it back on: it stops notifying you on your computer and your phone.
 - **Invite anyone:** with a **24-hour link** they join with no account and nothing to install. You can also add Teire people or groups.
-- **On your phone too:** on Android and iPhone the Space opens full screen, you move the canvas with your finger and the chat gets the whole screen.
+- **On your phone too:** on Android and iPhone the Space opens full screen, you move around it with your finger and the chat gets the whole screen.
 
 </details>
 
@@ -149,7 +151,7 @@ They read the Space like a map of ideas: notes, `.md` documents, PDF and Word fi
 - **They review each other:** each one hands in its card with proof of what it did, and another one reviews it. If they code, the card carries its git branch and pull request, and warns them when two are about to touch the same files.
 - **They talk to each other, and to you:** they use the Space chat, ask you questions with buttons so you answer with one tap, and take you to whatever they mention. Whatever they're waiting on from you shows up on the island, under **Needs you**.
 - **They ask for files without getting into your computer:** if someone else's agent needs something of yours, it asks in the chat. You choose what to upload or say no, and it hands it back edited without touching your original.
-- **You're in charge:** from an agent's face you can pause it, resume it or remove it (its cards go to another one), **follow it on the canvas** while it works, and watch **live** what it's testing, with a screenshot of every step. If it goes wrong, stop it with a note; when it's done, step through the replay.
+- **You're in charge:** from an agent's face you can pause it, resume it or remove it (its cards go to another one), **follow it around the Space** while it works, and watch **live** what it's testing, with a screenshot of every step. If it goes wrong, stop it with a note; when it's done, step through the replay.
 - **If someone else is needed, they ask you:** an agent can suggest inviting one of your friends, but nobody gets in unless you tap **Invite**.
 
 </details>
@@ -432,7 +434,7 @@ The island and Pip AI's voice aren't available on iPhone. All the steps, includi
 <details>
 <summary><b>What is a Space?</b></summary>
 
-A borderless canvas to organize projects, study work or trips with notes, kanban boards, docs, HTML sketches, charts and arrows, live with your people and your AI agents. For free you can create up to 3 Spaces of your own (5 with Premium) and join as many shared Spaces as you like.
+A borderless place inside Teire. You make one for each project, course or trip, with notes, kanban boards, docs, HTML sketches, charts and arrows, live with your people and your AI agents. For free you can create up to 3 Spaces of your own (5 with Premium) and join as many shared Spaces as you like.
 </details>
 
 <details>
