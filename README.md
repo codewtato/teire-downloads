@@ -104,7 +104,7 @@ It is a free app for **Windows, Linux, Android and iPhone**, in English and Span
 - **A chat with the client**, separate from your team chat.
 - **Bring things from your other Spaces** by dragging them: they are copied, and the original stays where it was.
 
-You can have **3 clients** for free and **10** with Premium. They don't count toward your other Spaces. For now it's in the [web version](https://useteire.app/app/); it reaches the app with the next release.
+You can have **3 clients** for free and **10** with Premium. They don't count toward your other Spaces. It's in the Windows and Linux app since 0.48.0, and in the [web version](https://useteire.app/app/).
 
 </details>
 
