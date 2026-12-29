@@ -89,7 +89,8 @@ A Space never ends. Make one for each thing: a job, a trip, a class. Put whateve
 - **Offline too:** what you do in a Space stays on your device and syncs on its own when your connection returns, even if you close Teire.
 - **A Space inside another:** link a Space inside another one or on a board card, see it in miniature and step in with one tap.
 - **Two Spaces at once:** on your computer, right-click a Space's tab to open it next to the other one, each with its own chat.
-- **Space chat:** with photos and GIFs (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own), 6 tones to choose from and buttons that take you to whatever is mentioned.
+- **See it larger:** double-click a photo, a page or a document to open it large, on your screen only. Write in the chat and your message goes with it.
+- **Space chat:** at the bottom and always at hand, or on the side with one button. Tap a person's or an agent's face to see only their conversation and what they're working on. With photos and GIFs (several at once), replies to a specific message, voice dictation (Beta), `@` mentions (with a sound of their own), 6 tones to choose from and buttons that take you to whatever is mentioned.
 - **Every Space in its place:** sort them into folders with an emoji and a color, and if one gets distracting, **mute** it for 1 hour, 8 hours or until you turn it back on: it stops notifying you on your computer and your phone.
 - **Invite anyone:** with a **24-hour link** they join with no account and nothing to install. You can also add Teire people or groups.
 - **On your phone too:** on Android and iPhone the Space opens full screen, you move around it with your finger and the chat gets the whole screen.
@@ -358,7 +359,7 @@ Optional, for those who want to make it their own. Everything important is free.
 
 - **Night shift:** your agents work through the cards you lined up while you sleep, and in the morning you approve each one or send it back. Your first night is free.
 - **Pip's wardrobe:** 11 pieces and 12 outfits in 3D, in several colors.
-- **17 themes** for the whole app, in light and dark: **Teire**, **Metal**, **Lit metal**, **Ember**, **Watercolor** and twelve gradients that melt and drift slowly (Midnight, Aurora, Cosmos, Neon, Ocean, Forest, Mint, Lavender, Love, Sunset, Peach and Eclipse). And if none of them is quite right, **build your own**: start from a ready-made palette or hit "Surprise me!", tweak the colors as you watch, and share it with a code. Without Premium you can **try them for a minute**.
+- **9 themes** for the whole app, in light and dark: **Teire** and eight slowly moving gradients that tint the whole app (Cyclone, Typhoon, Zonda, Tide, Spectrum, Prism, Chrome and Feather). And if none of them is quite right, **build your own**: start from a ready-made palette or hit "Surprise me!", tweak the colors as you watch, and share it with a code. Without Premium you can **try them for a minute**.
 - **Your Premium mark:** the Teire cube, the ring around your photo and your name in a green-to-violet gradient.
 - **Colors for your notes**, for the island and for the Pip AI orb, plus a **glass island** or one **pinned to the top**, like a notch.
 - **5 Spaces of your own** instead of 3.
