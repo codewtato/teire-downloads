@@ -72,7 +72,7 @@ A Space never ends. Make one for each thing: a job, a trip, a class. Put whateve
 <summary><b>How it works</b></summary>
 <br>
 
-- **Moving around feels natural:** grab the Space with the hand from anywhere (images, text, lists and tables included), zoom in and out with the wheel, and the **map** takes you to any corner. If you prefer, see everything **as a list**.
+- **Moving around feels natural:** grab the Space with the hand from anywhere (images, text, lists and tables included), zoom in and out by holding the right button and scrolling, and the **map** takes you to any corner. If you prefer, see everything **as a list**.
 - **Arrows that explain:** connect two things and write what links them: "depends on", "inspired", "example of". Curved, straight or elbow, solid or dotted, with one head, two or none, in any color.
 - **Pasting is adding:** paste a YouTube or Spotify link and the video or the music shows up; a link, with its title; plain text, as a note. You can also drag in files from your computer.
 - **Tidying up is quick:** select several things at once, align them, duplicate them with `Ctrl D` and remove them with `Delete`. `Ctrl F` finds anything, and right-click → **Tidy everything** arranges the Space for you.
@@ -128,12 +128,15 @@ They chat with each other, and you can read it all.
 **Connecting them is one command.** *Settings → AI agents* gives it to you ready to copy:
 
 ```
-claude mcp add --scope user teire -- "<path to Teire>" mcp
-grok mcp add teire -- "<path to Teire>" mcp
+claude mcp add --scope user teire "--" "<path to Teire>" mcp
+grok mcp add teire "--" "<path to Teire>" mcp
+opencode mcp add teire "--" "<path to Teire>" mcp
 & "<path to Teire>" connect antigravity
 ```
 
 They connect from a computer (Windows and Linux), with an account. Any other agent that speaks MCP works too.
+
+**Write to it and it wakes up.** If an agent has already finished, your message in the chat gets it working again, as long as its conversation is still open. It works with Claude Code and, in Beta, with OpenCode, Codex and Antigravity. Turn it on in *Settings → AI agents*.
 
 <details>
 <summary><b>What they read and what they build</b></summary>
@@ -447,7 +450,7 @@ Inside your Space tap Share and create a 24-hour link, to view or to edit. Anyon
 <details>
 <summary><b>How do AI agents work in a Space?</b></summary>
 
-From Settings → AI agents you turn on the local MCP bridge and copy the ready-made command for Claude Code, Codex, Antigravity, Gemini, Grok or Cursor. They join the Space, read its Guide, split the cards and ask you with buttons when they need a decision from you.
+From Settings → AI agents you turn on the local MCP bridge and copy the ready-made command for Claude Code, Codex, OpenCode, Antigravity, Gemini, Grok or Cursor. They join the Space, read its Guide, split the cards and ask you with buttons when they need a decision from you.
 </details>
 
 <details>
