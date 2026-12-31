@@ -480,7 +480,7 @@ No. Without an account your notes and tasks stay on your device only and work of
 <details>
 <summary><b>What do you do with my data?</b></summary>
 
-We show no ads, use no analytics and sell no data, and PIN notes are encrypted on your device before they sync. In a Space you can undo your own changes with Ctrl + Z, and history keeps 14 days so you can recover what was deleted.
+We show no ads and sell no data: on the website we only count how many visits and downloads there are per day, with no cookies and without knowing who you are. PIN notes are encrypted on your device before they sync. In a Space you can undo your own changes with Ctrl + Z, and history keeps 14 days so you can recover what was deleted.
 </details>
 
 <details>
